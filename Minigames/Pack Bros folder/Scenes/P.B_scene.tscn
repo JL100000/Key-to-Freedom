@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cxcn4jjjn7nne" path="res://General/Scenes/death_screen.tscn" id="7_uq3ki"]
 [ext_resource type="PackedScene" uid="uid://dq0o0qnwrbpc1" path="res://General/Scenes/win_screen.tscn" id="8_yik7y"]
 [ext_resource type="PackedScene" uid="uid://c80mpi261xeid" path="res://General/Scenes/win_screen_1.tscn" id="9_fyyxn"]
+[ext_resource type="AudioStream" uid="uid://m270reib5j0h" path="res://Minigames/Flying Parrot folder/Sound/Music_Composition_Task__Azariah.mp3" id="10_ig0yv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0uv5o"]
 texture = ExtResource("2_ig0yv")
@@ -3476,6 +3477,10 @@ one_shot = true
 [node name="WinScreen" parent="." unique_id=1584049398 instance=ExtResource("8_yik7y")]
 
 [node name="WinScreen_1" parent="." unique_id=1679688062 instance=ExtResource("9_fyyxn")]
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=531861294]
+stream = ExtResource("10_ig0yv")
+parameters/looping = false
 
 [connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]
 [connection signal="timeout" from="Win_timer" to="." method="_on_win_timer_timeout"]

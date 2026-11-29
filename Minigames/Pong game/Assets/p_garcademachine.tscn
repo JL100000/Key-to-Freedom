@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://6jagt07tj7th" path="res://Minigames/Pong game/Scripts/p_garcademachine.gd" id="1_dm662"]
 [ext_resource type="Texture2D" uid="uid://dnya8i04xl1ql" path="res://Minigames/Pong game/Asthetics/Pongtable.png" id="2_c43hb"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_c43hb"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_ruy4y"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ruy4y"]
 atlas = ExtResource("2_c43hb")
@@ -64,6 +65,9 @@ offset_bottom = 123.0
 theme_override_fonts/font = ExtResource("3_c43hb")
 theme_override_font_sizes/font_size = 15
 text = "Press E to enter"
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=2123668387]
+stream = ExtResource("4_ruy4y")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

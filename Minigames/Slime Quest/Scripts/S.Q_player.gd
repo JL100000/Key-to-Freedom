@@ -8,6 +8,9 @@ extends CharacterBody2D
 @onready var death_sound: AudioStreamPlayer = $death_sound
 @onready var explosion = preload("res://Minigames/Slime Quest/Prefabs/S.Q_explosion.tscn")
 @onready var spike_explosion = preload("res://Minigames/Slime Quest/Prefabs/S.Q_spike_explosion.tscn")
+
+
+
 var facing_directon = 1
 #The variable controls what direction you shoot in
 var start_position = Vector2(559,492)
@@ -35,6 +38,7 @@ func _physics_process(delta: float) -> void:
 	# Handles jump.
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
+		jump_sound.play()
 		#jump_sound.play()
 	if not can_move:
 		velocity.x = 0

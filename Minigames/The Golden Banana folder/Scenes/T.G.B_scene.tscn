@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://c80mpi261xeid" path="res://General/Scenes/win_screen_1.tscn" id="9_se23l"]
 [ext_resource type="PackedScene" uid="uid://slka5b1uppg2" path="res://General/Scenes/win_screen_2.tscn" id="10_b3ysd"]
 [ext_resource type="PackedScene" uid="uid://bk6hkrxv3h4bq" path="res://General/Prefabs/checkpoint.tscn" id="11_se23l"]
+[ext_resource type="AudioStream" uid="uid://m270reib5j0h" path="res://Minigames/Flying Parrot folder/Sound/Music_Composition_Task__Azariah.mp3" id="12_b3ysd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4d0g6"]
 texture = ExtResource("4_2nmqq")
@@ -565,3 +566,7 @@ position = Vector2(3621, 23)
 
 [node name="checkpoint3" parent="." unique_id=1065413744 instance=ExtResource("11_se23l")]
 position = Vector2(2471, -193)
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=640628269]
+stream = ExtResource("12_b3ysd")
+parameters/looping = true

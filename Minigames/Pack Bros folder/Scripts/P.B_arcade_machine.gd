@@ -3,6 +3,7 @@ extends Area2D
 @onready var label: Label = $Label
 var is_player_inside: bool = false
 @onready var label_2: Label = $Label2
+@onready var interact_sound: AudioStreamPlayer = $interact_sound
 
 
 func _ready() -> void:
@@ -22,6 +23,7 @@ func _on_body_entered(body: Node2D) -> void:
 		label.visible = true
 		label_2.visible = true
 		TokenManager.in_packbro = true
+		interact_sound.play()
 	#if area_entered and TokenManager.in_slime_quest:
 		#is_player_inside = false
 		#animation.play("idle")

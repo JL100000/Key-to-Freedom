@@ -4,6 +4,8 @@ extends CharacterBody2D
 @onready var win_screen_2: CanvasLayer = $"../WinScreen_2"
 @onready var win_screen_1: CanvasLayer = $"../WinScreen_1"
 @onready var animation : AnimatedSprite2D = $AnimatedSprite2D
+@onready var jump_sound: AudioStreamPlayer = $jump_sound
+
 var Checkpoint_Manager
 var facing_directon = 1
 const SPEED = 300.0
@@ -27,7 +29,7 @@ func _physics_process(delta: float) -> void:
 	
 	# Handles jump.
 	if Input.is_action_just_pressed("jump") and is_on_floor():
-
+		jump_sound.play()
 		velocity.y = JUMP_VELOCITY
 		#jump_sound.play()
 

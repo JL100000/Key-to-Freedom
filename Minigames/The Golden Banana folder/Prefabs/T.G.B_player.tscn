@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dtnkqraaon720" path="res://Minigames/The Golden Banana folder/Aesthetics/Monkey_2_Idle.png" id="2_2wwqr"]
 [ext_resource type="Texture2D" uid="uid://tbn21q3m3c5l" path="res://Minigames/The Golden Banana folder/Aesthetics/Monkey_2_Jump.png" id="3_y5r0c"]
 [ext_resource type="Texture2D" uid="uid://dr8h1kro1mclo" path="res://Minigames/The Golden Banana folder/Aesthetics/Monkey_2_Run.png" id="4_gvpku"]
+[ext_resource type="AudioStream" uid="uid://by6f4i81687q2" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_jump-high.ogg" id="5_gvpku"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ekeg2"]
 atlas = ExtResource("2_2wwqr")
@@ -120,3 +121,6 @@ shape = SubResource("RectangleShape2D_gvpku")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1269852931]
 zoom = Vector2(2, 2)
+
+[node name="jump_sound" type="AudioStreamPlayer" parent="." unique_id=195540999]
+stream = ExtResource("5_gvpku")

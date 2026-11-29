@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bhwftlkavdxbi" path="res://Minigames/Flying Parrot folder/Prefabs/F.P_tubes.tscn" id="7_ilcu1"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="8_uk8yi"]
 [ext_resource type="Texture2D" uid="uid://cw3vlsaus7elv" path="res://Minigames/Flying Parrot folder/Aesthetics/Screenshot 2026-09-15 130108.png" id="9_ugtop"]
+[ext_resource type="AudioStream" uid="uid://m270reib5j0h" path="res://Minigames/Flying Parrot folder/Sound/Music_Composition_Task__Azariah.mp3" id="10_6k6gu"]
 
 [node name="FP_scene" type="Node2D" unique_id=406394378]
 script = ExtResource("1_skpg4")
@@ -68,8 +69,9 @@ theme_override_fonts/font = ExtResource("8_uk8yi")
 theme_override_font_sizes/font_size = 35
 text = "Back"
 
-[node name="starttimer" type="Timer" parent="." unique_id=1142440282]
-wait_time = 2.0
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1717282513]
+stream = ExtResource("10_6k6gu")
+parameters/looping = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CanvasLayer2/Button" to="." method="_on_button_pressed"]

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bnmf7nq2inyra" path="res://Minigames/Flying Parrot folder/Scripts/F.P_arcade_machine.gd" id="1_fwjp0"]
 [ext_resource type="Texture2D" uid="uid://cyltfuvceibf" path="res://Minigames/Flying Parrot folder/Aesthetics/FlyingParrot Arcade_Machine.png" id="1_pep5x"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_3feh4"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_3feh4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_yeajf"]
 atlas = ExtResource("1_pep5x")
@@ -25,7 +26,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_fwjp0")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }, {
@@ -33,7 +34,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_3feh4")
 }],
-"loop": true,
+"loop": 1,
 "name": &"interact",
 "speed": 5.0
 }]
@@ -84,6 +85,9 @@ offset_bottom = 79.0
 theme_override_fonts/font = ExtResource("3_3feh4")
 theme_override_font_sizes/font_size = 15
 text = "Press E to enter"
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=2128191213]
+stream = ExtResource("4_3feh4")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

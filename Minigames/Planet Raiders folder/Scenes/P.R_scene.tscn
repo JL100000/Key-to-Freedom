@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c80mpi261xeid" path="res://General/Scenes/win_screen_1.tscn" id="4_5dxtm"]
 [ext_resource type="PackedScene" uid="uid://cxcn4jjjn7nne" path="res://General/Scenes/death_screen.tscn" id="5_41nxd"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="6_5dxtm"]
+[ext_resource type="AudioStream" uid="uid://m270reib5j0h" path="res://Minigames/Flying Parrot folder/Sound/Music_Composition_Task__Azariah.mp3" id="7_41nxd"]
 
 [node name="PR_scene" type="Node2D" unique_id=1521830615]
 script = ExtResource("1_stqa2")
@@ -52,6 +53,10 @@ offset_bottom = 8.0
 theme_override_fonts/font = ExtResource("6_5dxtm")
 theme_override_font_sizes/font_size = 35
 text = "Back"
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=263970130]
+stream = ExtResource("7_41nxd")
+parameters/looping = true
 
 [connection signal="timeout" from="PR_enemy_spawn" to="." method="_on_pr_enemy_spawn_timeout"]
 [connection signal="player_killed" from="PR_player" to="." method="_on_pr_player_player_killed"]

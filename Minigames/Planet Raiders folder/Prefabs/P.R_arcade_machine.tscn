@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cr2k8fh6l05yq" path="res://Minigames/Planet Raiders folder/Scripts/P.R_arcade_machine.gd" id="1_vrfmf"]
 [ext_resource type="Texture2D" uid="uid://bqbjx0ifvt55t" path="res://Minigames/Planet Raiders folder/Aesthetics/PlanetRaiders_Arcade_Machine (1).png" id="2_ev7hl"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_p40lv"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_ev7hl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d01c6"]
 atlas = ExtResource("2_ev7hl")
@@ -72,6 +73,9 @@ text = "Press E to enter"
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=29095482]
 position = Vector2(-1.5, 0)
 shape = SubResource("RectangleShape2D_0pusc")
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=733742566]
+stream = ExtResource("4_ev7hl")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

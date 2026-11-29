@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dbm3qxw6ojypf"]
+
+[ext_resource type="Texture2D" uid="uid://cwu00kaf6x6gg" path="res://General/Aesthetics/Art/Fire_Particle.png" id="1_miamu"]
+
+[sub_resource type="Curve" id="Curve_miamu"]
+_data = [Vector2(0.02209945, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.47321433), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_8ad3r"]
+offsets = PackedFloat32Array(0, 0.2668919, 0.4695946, 0.7804054)
+colors = PackedColorArray(0.8441754, 0.14925544, 0.16888593, 1, 0.9079851, 0.34325603, 0.107870944, 1, 0.8847995, 0.44003806, 0.07927463, 1, 0.95686275, 0.69803923, 0.65882355, 0.007843138)
+
+[node name="fire" type="Node2D" unique_id=839511561]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1528107288]
+amount = 500
+texture = ExtResource("1_miamu")
+lifetime = 1.5
+emission_shape = 1
+emission_sphere_radius = 30.0
+gravity = Vector2(0, -300)
+radial_accel_min = -50.0
+radial_accel_max = -40.0
+scale_amount_min = 0.2
+scale_amount_max = 0.5
+scale_amount_curve = SubResource("Curve_miamu")
+color_ramp = SubResource("Gradient_8ad3r")

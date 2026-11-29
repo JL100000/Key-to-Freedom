@@ -1,6 +1,7 @@
 extends StaticBody2D
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
 var is_player_inside: bool = false
+@onready var collect_sound: AudioStreamPlayer = $collect_sound
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -21,6 +22,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body is arcade_player:
 		is_player_inside = true
 		animation.play("interact")
+		collect_sound.play()
 
 
 func _on_area_2d_body_exited(body: Node2D) -> void:

@@ -1,5 +1,5 @@
 extends CharacterBody2D
-
+@onready var jump_sound: AudioStreamPlayer = $jump_sound
 @onready var death_screen: CanvasLayer = $"../DeathScreen"
 var gravity : float = 981
 var jumpforce : float = 400
@@ -16,3 +16,4 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	if Input.is_action_just_pressed("jump"):
 		velocity.y = -jumpforce
+		jump_sound.play()

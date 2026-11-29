@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bgp7wrd1qfkmc" path="res://General/Aesthetics/Art/Cardboardbox_open.png" id="1_54e2h"]
 [ext_resource type="Script" uid="uid://g0g5yidhgr2y" path="res://General/Scripts/open_cardboard_barrier.gd" id="1_gqh6n"]
+[ext_resource type="AudioStream" uid="uid://te1c8iniqjfk" path="res://Minigames/Slime Quest 2/Asthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_bump.ogg" id="3_pq2k3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_85rvy"]
 size = Vector2(202.10153, 186.49391)
@@ -53,6 +54,9 @@ sprite_frames = SubResource("SpriteFrames_ajgdd")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=971216543]
 position = Vector2(-67, 33.5)
 shape = SubResource("RectangleShape2D_ajgdd")
+
+[node name="collect_sound" type="AudioStreamPlayer" parent="." unique_id=1567392754]
+stream = ExtResource("3_pq2k3")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

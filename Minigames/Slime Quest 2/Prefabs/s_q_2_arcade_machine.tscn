@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cp6n2aapsqdgn" path="res://Minigames/Slime Quest 2/Asthetics/Slime_Quest_2_Arcade_Machine.png" id="1_gfqpx"]
 [ext_resource type="Script" uid="uid://hi84hq1itfiy" path="res://Minigames/Slime Quest 2/Scripts/s_q_2_arcade_machine.gd" id="1_nykes"]
 [ext_resource type="FontFile" uid="uid://rdw3id7s6mr3" path="res://General/Aesthetics/Fonts/capitol_city/capitolcityexpand.ttf" id="2_kpxmo"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_lems0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kpxmo"]
 atlas = ExtResource("1_gfqpx")
@@ -76,6 +77,9 @@ offset_right = 222.0
 offset_bottom = -218.0
 text = "Slime Quest 2"
 label_settings = SubResource("LabelSettings_85rvy")
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=127741639]
+stream = ExtResource("4_lems0")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

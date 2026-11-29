@@ -3,14 +3,12 @@ extends Node2D
 @onready var win_screen_2: CanvasLayer = $WinScreen_2
 @onready var win_screen: CanvasLayer = $WinScreen
 @onready var tubes: PackedScene = preload("res://Minigames/Flying Parrot folder/Prefabs/F.P_tubes.tscn")
-@onready var start_timer = $starttimer
+@onready var music: AudioStreamPlayer = $music
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	TokenManager.FP_score = 0
-	start_timer.start()
-	await start_timer.timeout
-	TokenManager.active = true
+	music.play()
 
 
 
@@ -19,12 +17,10 @@ func _process(delta: float) -> void:
 	$CanvasLayer/Control/Label.text = "SCORE: " + str(TokenManager.FP_score)
 	if TokenManager.FP_score == 2000:
 		if TokenManager.flying_parrot_won == true:
-			TokenManager.active = false
 			get_tree().paused = true
 			if win_screen_1:
 				win_screen_1.show()
 		if TokenManager.flying_parrot_won == false:
-			TokenManager.active = false
 			get_tree().paused = true
 			TokenManager.add_tokens(1)
 			TokenManager.flying_parrot_won = true

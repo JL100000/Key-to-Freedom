@@ -8,6 +8,7 @@ var score = 0
 @onready var win_screen_2: CanvasLayer = $WinScreen_2
 @onready var game_ui: Control = $game_ui
 @onready var score_label: Label = $game_ui/score_label
+@onready var music: AudioStreamPlayer = $music
 
 
 
@@ -15,6 +16,7 @@ func _ready():
 	_update_ui()
 	TokenManager.enemies_spawning = true
 	TokenManager.enemies_shooting = true
+	music.play()
 
 func _update_ui():
 	$game_ui/score_label.text = "Score: " + str(score)

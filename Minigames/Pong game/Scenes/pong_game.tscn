@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://slka5b1uppg2" path="res://General/Scenes/win_screen_2.tscn" id="7_0ldaa"]
 [ext_resource type="PackedScene" uid="uid://c80mpi261xeid" path="res://General/Scenes/win_screen_1.tscn" id="8_htpsm"]
 [ext_resource type="PackedScene" uid="uid://d1yokmeyoxgtc" path="res://General/Scenes/lose_screen.tscn" id="9_htpsm"]
+[ext_resource type="AudioStream" uid="uid://duo2wixdjdkoy" path="res://Minigames/Slime Quest 2/Sound/The_Lonely_Almond (2).mp3" id="10_ktyjf"]
 
 [node name="pong_game" type="Node2D" unique_id=1494256591]
 script = ExtResource("1_o1q40")
@@ -52,3 +53,6 @@ width = 4.0
 default_color = Color(1, 0, 0, 0)
 
 [node name="LoseScreen" parent="." unique_id=926226242 instance=ExtResource("9_htpsm")]
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1464411933]
+stream = ExtResource("10_ktyjf")
