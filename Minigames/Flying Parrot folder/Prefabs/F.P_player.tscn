@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://esc82hj51shg"]
 
 [ext_resource type="Texture2D" uid="uid://dh0qshku2caig" path="res://Minigames/Flying Parrot folder/Aesthetics/FlyingParrot (1).png" id="1_eqgwb"]
-[ext_resource type="Script" uid="uid://bcvxh7hnmt7km" path="res://Minigames/Flying Parrot folder/Scripts/F.P_player.gd" id="1_jo8h0"]
+[ext_resource type="Script" uid="uid://bcvxh7hnmt7km" path="res://Minigames/Flying Parrot folder/Scripts/fpplayer.gd" id="1_jo8h0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jo8h0"]
 atlas = ExtResource("1_eqgwb")

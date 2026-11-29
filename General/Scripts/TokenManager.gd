@@ -17,6 +17,7 @@ var play_again: int = 0
 var slime_quest_2_won: bool = false
 var the_golden_banana_won: bool = false
 var pong_game_won: bool = false
+var active = false
 func add_tokens(amount: int) -> void:
 	tokens += amount
 	print("Tokens added! Current balance: ", tokens)

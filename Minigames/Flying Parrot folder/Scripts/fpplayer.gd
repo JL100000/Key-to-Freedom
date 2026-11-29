@@ -4,8 +4,11 @@ extends CharacterBody2D
 var gravity : float = 981
 var jumpforce : float = 400
 
+
 func _physics_process(delta: float) -> void:
+	if !TokenManager.active: return
 	if position.y > 650 or position.y < 20:
+		TokenManager.active = false
 		get_tree().paused = true
 		if death_screen:
 			death_screen.show() 

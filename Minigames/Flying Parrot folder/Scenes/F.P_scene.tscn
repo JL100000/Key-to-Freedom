@@ -68,5 +68,8 @@ theme_override_fonts/font = ExtResource("8_uk8yi")
 theme_override_font_sizes/font_size = 35
 text = "Back"
 
+[node name="starttimer" type="Timer" parent="." unique_id=1142440282]
+wait_time = 2.0
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CanvasLayer2/Button" to="." method="_on_button_pressed"]
