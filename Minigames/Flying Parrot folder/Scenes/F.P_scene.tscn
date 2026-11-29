@@ -35,7 +35,6 @@ texture = ExtResource("9_ugtop")
 position = Vector2(1224, -120)
 
 [node name="Timer" type="Timer" parent="." unique_id=1480242639]
-wait_time = 1.5
 autostart = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2066018582]
@@ -72,6 +71,10 @@ text = "Back"
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1717282513]
 stream = ExtResource("10_6k6gu")
 parameters/looping = true
+
+[node name="start_delay" type="Timer" parent="." unique_id=831191030]
+wait_time = 2.0
+one_shot = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="CanvasLayer2/Button" to="." method="_on_button_pressed"]

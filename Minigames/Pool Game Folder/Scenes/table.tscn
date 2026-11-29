@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://c7e0ixwwsitrl"]
+
+[ext_resource type="Texture2D" uid="uid://gnnxdq2rjic4" path="res://Minigames/Pool Game Folder/Aesthetics/table.png" id="1_h6arr"]
+
+[node name="table" type="Sprite2D" unique_id=532753999]
+texture_filter = 1
+scale = Vector2(0.96000004, 0.87315637)
+texture = ExtResource("1_h6arr")
+centered = false
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=222098767]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=2110857316]
+polygon = PackedVector2Array(88.541664, 56.11824, 110.416664, 77.87837, 555.2083, 77.87837, 563.5416, 56.11824, 563.5416, -140.86824, 88.541664, -140.86824)
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=1997064008]
+rotation = 3.1415927
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D3" unique_id=786348641]
+position = Vector2(-1192.7084, -677.9999)
+polygon = PackedVector2Array(89.583374, 56.118286, 111.458374, 77.87842, 562.5, 77.87836, 570.8333, 56.118225, 570.8333, -140.86829, 89.58325, -140.86823)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1425696512]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=521038972]
+position = Vector2(529.1667, 0)
+polygon = PackedVector2Array(93.74994, 56.11824, 101.041626, 77.87837, 552.0833, 77.87837, 573.9583, 56.11824, 573.9583, -143.15878, 93.74994, -143.15878)
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=123787389]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D4" unique_id=2018298661]
+position = Vector2(-160.41669, 743.2804)
+rotation = 3.1415927
+polygon = PackedVector2Array(-725.00006, 121.39876, -717.7083, 143.15889, -270.83334, 143.15881, -248.95834, 121.39868, -248.95836, -79.02362, -725.00006, -77.878265)
