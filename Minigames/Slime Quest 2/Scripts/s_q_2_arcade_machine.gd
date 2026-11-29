@@ -3,6 +3,7 @@ extends Area2D
 @onready var label: Label = $Label
 @onready var label_2: Label = $Label2
 var is_player_inside: bool = false
+@onready var interact_sound: AudioStreamPlayer = $interact_sound
 
 
 # Called when the node enters the scene tree for the first time.
@@ -23,6 +24,7 @@ func _on_body_entered(body: Node2D) -> void:
 		animation.play("interact")
 		label.visible = true
 		label_2.visible = true
+		interact_sound.play()
 		TokenManager.in_slime_quest = true
 	#if area_entered and TokenManager.in_packbro:
 		#is_player_inside = false

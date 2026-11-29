@@ -4,6 +4,9 @@ extends Area2D
 @onready var label: Label = $Label
 var is_player_inside: bool = false
 @onready var label_2: Label = $Label2
+@onready var interact_sound: AudioStreamPlayer = $interact_sound
+@onready var enter_sound: AudioStreamPlayer = $enter_sound
+
 
 func _ready() -> void:
 	label.visible = false
@@ -15,10 +18,12 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if is_player_inside == true and Input.is_action_just_pressed("interact"):
+		enter_sound.play()
 		get_tree().change_scene_to_file("res://Minigames/Slime Quest/Scenes/S.Q_scene.tscn")
 		#The two lines below ensure that previous checkpoints from other affected games are not carried into this one
 		Gamedate.has_checkpoint = false
 		Gamedate.checkpoint = Vector2.ZERO
+
 
 
 
@@ -33,6 +38,7 @@ func _on_body_entered(body: Node2D) -> void:
 		label.visible = true
 		label_2.visible = true
 		TokenManager.in_slime_quest = true
+		interact_sound.play()
 	#if area_entered and TokenManager.in_packbro:
 		#is_player_inside = false
 		#animation.play("idle")

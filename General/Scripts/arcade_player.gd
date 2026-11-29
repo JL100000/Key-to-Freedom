@@ -1,9 +1,13 @@
 extends CharacterBody2D
 class_name arcade_player
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
-@export var SPEED: float = 300.0
+@export var SPEED: float = 250.0
+@onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
 
+func _ready() -> void:
+	audio_stream_player.play()
 func _physics_process(delta: float) -> void:
+	pass
 
 	velocity = Vector2.ZERO
 	

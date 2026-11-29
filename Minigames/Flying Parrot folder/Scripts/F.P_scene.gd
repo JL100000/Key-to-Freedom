@@ -3,9 +3,12 @@ extends Node2D
 @onready var win_screen_2: CanvasLayer = $WinScreen_2
 @onready var win_screen: CanvasLayer = $WinScreen
 @onready var tubes: PackedScene = preload("res://Minigames/Flying Parrot folder/Prefabs/F.P_tubes.tscn")
+@onready var music: AudioStreamPlayer = $music
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	TokenManager.FP_score = 0
+	music.play()
 
 
 

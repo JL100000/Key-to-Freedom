@@ -3,6 +3,8 @@ extends Area2D
 var is_player_inside: bool = false
 @onready var label_2: Label = $Label2
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
+@onready var interact_sound: AudioStreamPlayer = $interact_sound
+
 
 
 func _ready() -> void:
@@ -21,6 +23,7 @@ func _on_body_entered(body: Node2D) -> void:
 		animation.play("interact")
 		label.visible = true
 		label_2.visible = true
+		interact_sound.play()
 
 
 func _on_body_exited(body: Node2D) -> void:

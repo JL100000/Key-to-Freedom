@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://duo2wixdjdkoy"
+path="res://.godot/imported/The_Lonely_Almond (2).mp3-099bfa0b6b18bcd271b54d15dbd7934f.mp3str"
+
+[deps]
+
+source_file="res://Minigames/Slime Quest 2/Sound/The_Lonely_Almond (2).mp3"
+dest_files=["res://.godot/imported/The_Lonely_Almond (2).mp3-099bfa0b6b18bcd271b54d15dbd7934f.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

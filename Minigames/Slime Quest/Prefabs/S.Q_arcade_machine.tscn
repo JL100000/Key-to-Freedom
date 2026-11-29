@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://b53jxch20isgu" path="res://Minigames/Slime Quest/Scripts/S.Q_arcade_machine.gd" id="1_bppbw"]
 [ext_resource type="Texture2D" uid="uid://top3pxpi0st0" path="res://Minigames/Slime Quest 2/Asthetics/Slime_Quest_Arcade_Machine.png" id="2_bppbw"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="2_cnbyn"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_6my17"]
+[ext_resource type="AudioStream" uid="uid://s0svshiofmvq" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_throw.ogg" id="5_k2r1r"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h7kfb"]
 atlas = ExtResource("2_bppbw")
@@ -25,7 +27,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_r7fhb")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }, {
@@ -33,7 +35,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ej00e")
 }],
-"loop": true,
+"loop": 1,
 "name": &"interact",
 "speed": 5.0
 }]
@@ -79,6 +81,12 @@ grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_cnbyn")
 theme_override_font_sizes/font_size = 15
 text = "Press E to enter"
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=1613580007]
+stream = ExtResource("4_6my17")
+
+[node name="enter_sound" type="AudioStreamPlayer" parent="." unique_id=53013773]
+stream = ExtResource("5_k2r1r")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://srnl5d82pbbc" path="res://T.G.B_arcade_machine.gd" id="1_20rar"]
 [ext_resource type="Texture2D" uid="uid://cln52ynbrwqtp" path="res://Minigames/The Golden Banana folder/Aesthetics/Golden_Banana_Arcade_Machine.png" id="2_qohsm"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_nw6cn"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_qohsm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2ultx"]
 atlas = ExtResource("2_qohsm")
@@ -80,6 +81,9 @@ grow_vertical = 2
 theme_override_fonts/font = ExtResource("3_nw6cn")
 theme_override_font_sizes/font_size = 15
 text = "Press E to enter"
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=291151627]
+stream = ExtResource("4_qohsm")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

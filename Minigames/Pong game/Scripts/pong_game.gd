@@ -12,6 +12,7 @@ extends Node2D
 @onready var death_screen: CanvasLayer = $DeathScreen
 @export var final_score = 3
 @onready var lose_screen: CanvasLayer = $LoseScreen
+@onready var music: AudioStreamPlayer = $music
 
 var score = Vector2i.ZERO
 var game_area_size = Vector2(1152, 648)
@@ -22,6 +23,7 @@ func _ready() -> void:
 	ball.bounced.connect(_on_ball_bounced)
 	randomize()
 	reset_round()
+	music.play()
 
 func _draw() -> void:
 	var line_start = Vector2(game_area_size.x/2.0, 0)

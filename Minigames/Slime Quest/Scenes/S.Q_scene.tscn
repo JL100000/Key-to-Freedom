@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://dgmtfp02b4k2f" path="res://Minigames/Slime Quest/Prefabs/S.Q_portal.tscn" id="8_nhumq"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="9_w6o3x"]
 [ext_resource type="Texture2D" uid="uid://ddgbh6jwp7aug" path="res://Minigames/Slime Quest 2/Asthetics/New Piskel-1.png.png" id="10_bgl3u"]
+[ext_resource type="AudioStream" uid="uid://duo2wixdjdkoy" path="res://Minigames/Slime Quest 2/Sound/The_Lonely_Almond (2).mp3" id="11_wpcq1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cv8kw"]
 texture = ExtResource("3_wpcq1")
@@ -479,5 +480,8 @@ z_index = -3
 position = Vector2(392, 920)
 scale = Vector2(8.503906, 5.7246094)
 texture = ExtResource("10_bgl3u")
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=12660156]
+stream = ExtResource("11_wpcq1")
 
 [connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]

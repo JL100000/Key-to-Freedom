@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ckft58cuosdhm"]
+
+[ext_resource type="Texture2D" uid="uid://brkv5c02qo50p" path="res://Minigames/Slime Quest 2/Asthetics/water_slimeplosion (1).png" id="1_na6mr"]
+
+[node name="rain" type="Node2D" unique_id=1132136483]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1369558648]
+amount = 100
+texture = ExtResource("1_na6mr")
+emission_shape = 3
+emission_rect_extents = Vector2(550, 1)
+gravity = Vector2(-300, 1250)
+scale_amount_min = 0.05
+scale_amount_max = 0.3
+color = Color(0.5686275, 0.6431373, 0.9647059, 1)

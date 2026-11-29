@@ -1,31 +1,32 @@
 [gd_scene format=3 uid="uid://esc82hj51shg"]
 
 [ext_resource type="Script" uid="uid://bcvxh7hnmt7km" path="res://Minigames/Flying Parrot folder/Scripts/F.P_player.gd" id="1_jo8h0"]
-[ext_resource type="Texture2D" uid="uid://c2u8eeq2r5ptj" path="res://Minigames/Flying Parrot folder/Aesthetics/Flying_Parrot_2 (1).png" id="2_jo8h0"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_2g3u1"]
-atlas = ExtResource("2_jo8h0")
-region = Rect2(0, 0, 320, 320)
+[ext_resource type="Texture2D" uid="uid://by6mjdd3l4hec" path="res://Minigames/Flying Parrot folder/Aesthetics/Flying_Parrot_2 (2).png" id="2_2g3u1"]
+[ext_resource type="AudioStream" uid="uid://by6f4i81687q2" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_jump-high.ogg" id="3_2g3u1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f4g8k"]
-atlas = ExtResource("2_jo8h0")
-region = Rect2(320, 0, 320, 320)
+atlas = ExtResource("2_2g3u1")
+region = Rect2(0, 0, 320, 320)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q22co"]
-atlas = ExtResource("2_jo8h0")
+atlas = ExtResource("2_2g3u1")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8hvt"]
+atlas = ExtResource("2_2g3u1")
 region = Rect2(0, 320, 320, 320)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_q22co"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_2g3u1")
-}, {
-"duration": 1.0,
 "texture": SubResource("AtlasTexture_f4g8k")
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_q22co")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8hvt")
 }],
 "loop": 1,
 "name": &"idle",
@@ -50,3 +51,6 @@ autoplay = "idle"
 position = Vector2(0, -9)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_u8hvt")
+
+[node name="jump_sound" type="AudioStreamPlayer" parent="." unique_id=2117411178]
+stream = ExtResource("3_2g3u1")
