@@ -11,6 +11,7 @@ extends CharacterBody2D
 
 
 
+
 var facing_directon = 1
 #The variable controls what direction you shoot in
 var start_position = Vector2(559,492)
@@ -73,7 +74,7 @@ func _physics_process(delta: float) -> void:
 		animation.play("jump")
 #Depending on action this controls all animations
 func respawn():
-	#death_sound.play()
+	death_sound.play()
 	var player_explosion = explosion.instantiate()
 	player_explosion.position = position
 	get_parent().add_child(player_explosion)
@@ -85,6 +86,7 @@ func respawn():
 #Handles death respawing at start position with all indicaters of death
 func respawn_1():
 	can_move = false
+	death_sound.play()
 	var player_explosion_spike = spike_explosion.instantiate()
 	player_explosion_spike.position = position
 	get_parent().add_child(player_explosion_spike)
