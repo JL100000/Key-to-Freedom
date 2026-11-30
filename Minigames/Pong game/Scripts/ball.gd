@@ -3,7 +3,7 @@ class_name Ball
 
 signal bounced
 
-@export var speed_increase_per_bounce = 20
+@export var speed_increase_per_bounce = 50
 
 var debug_mode = false
 var speed = START_SPEED

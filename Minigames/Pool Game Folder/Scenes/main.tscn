@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://d030gdt8om58a"]
+
+[ext_resource type="PackedScene" uid="uid://c7e0ixwwsitrl" path="res://Minigames/Pool Game Folder/Prefabs/table.tscn" id="1_f78og"]
+[ext_resource type="Script" uid="uid://mpfjouinyevg" path="res://Minigames/Pool Game Folder/Scripts/main.gd" id="1_y4jwc"]
+[ext_resource type="PackedScene" uid="uid://bmm5ox1km4p45" path="res://Minigames/Pool Game Folder/Prefabs/poolball.tscn" id="2_5beur"]
+[ext_resource type="Script" uid="uid://dalr8x6c13x5c" path="res://Minigames/Pool Game Folder/Scripts/progress_bar.gd" id="4_xjowx"]
+[ext_resource type="PackedScene" uid="uid://25eti5asmwxl" path="res://Minigames/Pool Game Folder/Prefabs/cue.tscn" id="5_bjxam"]
+[ext_resource type="PackedScene" uid="uid://c80mpi261xeid" path="res://General/Scenes/win_screen_1.tscn" id="6_57g8c"]
+[ext_resource type="PackedScene" uid="uid://slka5b1uppg2" path="res://General/Scenes/win_screen_2.tscn" id="7_g6m13"]
+[ext_resource type="PackedScene" uid="uid://cxcn4jjjn7nne" path="res://General/Scenes/death_screen.tscn" id="8_qbq5c"]
+[ext_resource type="PackedScene" uid="uid://dq0o0qnwrbpc1" path="res://General/Scenes/win_screen.tscn" id="9_do5vb"]
+[ext_resource type="PackedScene" uid="uid://d1yokmeyoxgtc" path="res://General/Scenes/lose_screen.tscn" id="10_g6m13"]
+
+[node name="Main" type="Node2D" unique_id=681456452]
+script = ExtResource("1_y4jwc")
+ball_scene = ExtResource("2_5beur")
+
+[node name="Table" parent="." unique_id=532753999 instance=ExtResource("1_f78og")]
+
+[node name="PottedPanel" type="Panel" parent="." unique_id=606648827]
+offset_top = 590.0
+offset_right = 1152.0
+offset_bottom = 650.0
+
+[node name="LivesLabel" type="Label" parent="." unique_id=703455774]
+offset_left = 950.0
+offset_top = 595.0
+offset_right = 1080.0
+offset_bottom = 647.0
+theme_override_font_sizes/font_size = 35
+text = "LIVES: 3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ShotsLabel" type="Label" parent="." unique_id=717549532]
+offset_left = 700.0
+offset_top = 595.0
+offset_right = 851.0
+offset_bottom = 647.0
+theme_override_font_sizes/font_size = 35
+text = "SHOTS: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PowerBar" type="ProgressBar" parent="." unique_id=802899892]
+z_index = 1
+offset_left = 191.0
+offset_top = 147.0
+offset_right = 291.0
+offset_bottom = 177.0
+show_percentage = false
+script = ExtResource("4_xjowx")
+
+[node name="Cue" parent="." unique_id=265941959 instance=ExtResource("5_bjxam")]
+position = Vector2(191, 147)
+
+[node name="WinScreen_1" parent="." unique_id=1584049398 instance=ExtResource("6_57g8c")]
+
+[node name="WinScreen_2" parent="." unique_id=748731164 instance=ExtResource("7_g6m13")]
+
+[node name="DeathScreen" parent="." unique_id=926226242 instance=ExtResource("8_qbq5c")]
+
+[node name="WinScreen" parent="." unique_id=203459906 instance=ExtResource("9_do5vb")]
+
+[node name="LoseScreen" parent="." unique_id=557136467 instance=ExtResource("10_g6m13")]
+
+[connection signal="shoot" from="Cue" to="." method="_on_cue_shoot"]

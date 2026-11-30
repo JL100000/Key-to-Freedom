@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c7e0ixwwsitrl"]
+
+[ext_resource type="Texture2D" uid="uid://gnnxdq2rjic4" path="res://Minigames/Pool Game Folder/Aesthetics/table.png" id="1_h6arr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ow6fw"]
+size = Vector2(208.33333, 210.72974)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nqii"]
+size = Vector2(46.666656, 196.98648)
+
+[node name="table" type="Sprite2D" unique_id=532753999]
+texture_filter = 1
+scale = Vector2(0.96000004, 0.87315637)
+texture = ExtResource("1_h6arr")
+centered = false
+
+[node name="cushions" type="StaticBody2D" parent="." unique_id=222098767]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="cushions" unique_id=2110857316]
+polygon = PackedVector2Array(88.541664, 56.11824, 110.416664, 77.87837, 555.2083, 77.87837, 563.5416, 56.11824, 563.5416, -140.86824, 88.541664, -140.86824)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="cushions" unique_id=786348641]
+position = Vector2(1192.7084, 678)
+rotation = -3.1415925
+polygon = PackedVector2Array(89.583374, 56.118286, 111.458374, 77.87842, 562.5, 77.87836, 570.8333, 56.118225, 570.8333, -140.86829, 89.58325, -140.86823)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="cushions" unique_id=521038972]
+position = Vector2(529.1667, 0)
+polygon = PackedVector2Array(93.74994, 56.11824, 101.041626, 77.87837, 552.0833, 77.87837, 573.9583, 56.11824, 573.9583, -143.15878, 93.74994, -143.15878)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="cushions" unique_id=2018298661]
+position = Vector2(-160.41669, 743.2804)
+rotation = -3.1415925
+polygon = PackedVector2Array(-725.00006, 121.39876, -717.7083, 143.15889, -270.83334, 143.15881, -248.95834, 121.39868, -248.95836, -79.02362, -725.00006, -77.878265)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="cushions" unique_id=534490495]
+position = Vector2(-64.58333, -153.46623)
+rotation = -1.5707963
+polygon = PackedVector2Array(-736.4088, 120.83342, -713.5034, 142.70844, -270.28378, 142.70837, -248.95834, 121.39868, -248.95836, -79.02362, -736.4088, -79.16657)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="cushions" unique_id=200726097]
+position = Vector2(1264.5833, 830.3209)
+rotation = 1.5707964
+polygon = PackedVector2Array(-735.2635, 119.79175, -713.5034, 142.70844, -270.28378, 142.70837, -247.37836, 120.833374, -247.37836, -79.166626, -736.4088, -79.16657)
+
+[node name="Pockets" type="Area2D" parent="." unique_id=1109019105]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pockets" unique_id=1965721292]
+position = Vector2(-37.499996, -32.06757)
+shape = SubResource("RectangleShape2D_ow6fw")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Pockets" unique_id=676788823]
+position = Vector2(-37.5, 710)
+shape = SubResource("RectangleShape2D_ow6fw")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Pockets" unique_id=613232766]
+position = Vector2(1229, 710)
+shape = SubResource("RectangleShape2D_ow6fw")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Pockets" unique_id=1518381667]
+position = Vector2(1229, -32.068)
+shape = SubResource("RectangleShape2D_ow6fw")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Pockets" unique_id=140684429]
+position = Vector2(593.3333, -43.520267)
+shape = SubResource("RectangleShape2D_7nqii")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Pockets" unique_id=1763120666]
+position = Vector2(593.74994, 720.375)
+shape = SubResource("RectangleShape2D_7nqii")

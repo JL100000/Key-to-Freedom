@@ -106,6 +106,7 @@ ball_control={
 [physics]
 
 3d/physics_engine="Jolt Physics"
+2d/default_gravity_vector=Vector2(0, 0)
 
 [rendering]
 

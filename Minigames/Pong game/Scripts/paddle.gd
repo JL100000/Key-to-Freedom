@@ -10,7 +10,7 @@ var velocity= 0.0
 var accleration = 50.0
 
 const MAX_HUMAN_VELOCITY = 14.0
-const MAX_VELOCITY = 6.0
+const MAX_VELOCITY = 4.0
 
 func _physics_process(delta: float) -> void:
 	if !active: return
