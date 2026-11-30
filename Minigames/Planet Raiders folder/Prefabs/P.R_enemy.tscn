@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://h6qg5q7kts0f" path="res://Minigames/Planet Raiders folder/Scripts/P.R_enemy.gd" id="1_jiwlb"]
 [ext_resource type="Texture2D" uid="uid://bcdw4w4rhlgbo" path="res://Minigames/Planet Raiders folder/Aesthetics/Space_Enemy.png" id="2_jiwlb"]
+[ext_resource type="AudioStream" uid="uid://dhbf5rxxn1vmb" path="res://Minigames/Planet Raiders folder/Sound/laserRetro_002.ogg" id="3_w1b42"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_w1b42"]
 atlas = ExtResource("2_jiwlb")
@@ -95,6 +96,9 @@ shape = SubResource("RectangleShape2D_kc7gn")
 [node name="Enemy_laser" type="Timer" parent="." unique_id=1633680230]
 wait_time = 2.0
 autostart = true
+
+[node name="shoot_sound" type="AudioStreamPlayer" parent="." unique_id=1491992609]
+stream = ExtResource("3_w1b42")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="timeout" from="Enemy_laser" to="." method="_on_enemy_laser_timeout"]

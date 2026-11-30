@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://esc82hj51shg"]
 
-[ext_resource type="Script" uid="uid://bcvxh7hnmt7km" path="res://Minigames/Flying Parrot folder/Scripts/F.P_player.gd" id="1_jo8h0"]
+[ext_resource type="Script" uid="uid://bcvxh7hnmt7km" path="res://Minigames/Flying Parrot folder/Scripts/fpplayer.gd" id="1_jo8h0"]
 [ext_resource type="Texture2D" uid="uid://by6mjdd3l4hec" path="res://Minigames/Flying Parrot folder/Aesthetics/Flying_Parrot_2 (2).png" id="2_2g3u1"]
 [ext_resource type="AudioStream" uid="uid://by6f4i81687q2" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_jump-high.ogg" id="3_2g3u1"]
 

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://w1gn7lvhbgcw" path="res://Minigames/Pack Bros folder/Scripts/P.B_enemy.gd" id="1_g7ngk"]
 [ext_resource type="Texture2D" uid="uid://codnykjwfu1fj" path="res://Minigames/Pack Bros folder/Aesthetics/pac man v2/PackBro.png" id="2_so16w"]
+[ext_resource type="AudioStream" uid="uid://8rk2yqsuajyx" path="res://Minigames/Pack Bros folder/Sound/slime_001.ogg" id="3_1ieeo"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_t4g6b"]
 atlas = ExtResource("2_so16w")
@@ -20,7 +21,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_30yes")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -49,6 +50,12 @@ autoplay = "default"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1382129446]
 position = Vector2(0, -19.999998)
 shape = SubResource("CircleShape2D_lgw76")
+
+[node name="idle_sound" type="AudioStreamPlayer" parent="." unique_id=2039783894]
+stream = ExtResource("3_1ieeo")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true
 
 [connection signal="target_reached" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_target_reached"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

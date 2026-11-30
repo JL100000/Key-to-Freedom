@@ -3,6 +3,7 @@ class_name arcade_player
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
 @export var SPEED: float = 250.0
 @onready var audio_stream_player: AudioStreamPlayer = $"../AudioStreamPlayer"
+@onready var footsteps: AudioStreamPlayer = $footsteps
 
 func _ready() -> void:
 	audio_stream_player.play()
@@ -18,16 +19,22 @@ func _physics_process(delta: float) -> void:
 		velocity.y = SPEED
 	if Input.is_action_pressed("right"):
 		velocity.x = SPEED
+		animation.play("move")
+		animation.flip_h = false
 	if Input.is_action_pressed("left"):
+		animation.play("move")
 		velocity.x = -SPEED
+		animation.flip_h = true
 		
 	
 	move_and_slide()
-	#position.y = clamp(position.y, 170, 625)
-	#position.x = clamp(position.x, 21, 1131)
+
 	
-	if velocity.y == 0:
+	if velocity.length() == 0:
 		animation.play("default")
+		footsteps.stop()
 	else:
 		animation.play("move")
+		if not footsteps.playing:
+			footsteps.play()
 	

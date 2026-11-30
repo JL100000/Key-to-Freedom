@@ -1,6 +1,7 @@
 extends Area2D
 signal  activated1
 @onready var animation: AnimatedSprite2D = $AnimatedSprite2D
+@onready var activated_sound: AudioStreamPlayer = $activated_sound
 
 
 # Called when the node enters the scene tree for the first time.
@@ -15,4 +16,5 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	animation.play("activated")
+	activated_sound.play()
 	activated1.emit()

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://611bg8k7wtmp" path="res://General/Aesthetics/Art/1.jpg" id="3_1ehe0"]
 [ext_resource type="Texture2D" uid="uid://bskj5wqs2egk1" path="res://General/Aesthetics/Art/Slime_Quest_Arcade_Machine1.png" id="4_ygq0m"]
 [ext_resource type="Texture2D" uid="uid://wvlwis8g7d8" path="res://Minigames/Pack Bros folder/Aesthetics/PakBro Arcade Machine (1).png" id="5_omy60"]
+[ext_resource type="AudioStream" uid="uid://b3hjvf2ccu8la" path="res://General/Sound/The_Key_To_Freedom_Music_Score.mp3" id="6_omy60"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_j3wif"]
 atlas = ExtResource("4_ygq0m")
@@ -97,6 +98,9 @@ position = Vector2(896, 408)
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_4fc5a")
 autoplay = "default"
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1226212404]
+stream = ExtResource("6_omy60")
 
 [connection signal="pressed" from="Play_Button" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="Tutorial_Button" to="." method="_on_tutorial_button_pressed"]
