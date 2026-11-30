@@ -2,6 +2,9 @@ extends Area2D
 signal player_killed
 @onready var laser_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_player_missile.tscn")
 @onready var explosion_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_explosion.tscn")
+@onready var death_sound: AudioStreamPlayer = $death_sound
+@onready var shoot_sound: AudioStreamPlayer = $shoot_sound
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -26,6 +29,7 @@ func _process(delta: float) -> void:
 
 func _on_area_entered(area: Area2D) -> void:
 	if area is enemy_laser:
+		death_sound.play()
 		var explosion = explosion_prefab.instantiate()
 		explosion.position = position
 		get_parent().add_child(explosion)

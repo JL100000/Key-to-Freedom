@@ -3,6 +3,7 @@ class_name enemy
 @export var speed = 3
 @onready var explosion_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_explosion.tscn")
 @onready var laser_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_enemy_laser.tscn")
+@onready var shoot_sound: AudioStreamPlayer = $shoot_sound
 signal enemy_killed
 
 
@@ -27,6 +28,7 @@ func _on_area_entered(area: Area2D) -> void:
 func _on_enemy_laser_timeout() -> void:
 	if TokenManager.enemies_shooting == true:
 		var laser_1 = laser_prefab.instantiate()
+		shoot_sound.play()
 		laser_1.position = position
 		get_parent().add_child(laser_1)
 		laser_1.add_to_group("missiles")
