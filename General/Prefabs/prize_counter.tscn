@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bjbv0f0rq7des" path="res://General/Scripts/prize_counter.gd" id="1_w3y70"]
 [ext_resource type="Texture2D" uid="uid://xwwy7wo08ohv" path="res://General/Aesthetics/Art/Double_PrizeCounter.png" id="2_bvjjl"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_bvjjl"]
+[ext_resource type="AudioStream" uid="uid://1sk42oc1avmu" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_select.ogg" id="4_7rlyh"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7rlyh"]
 atlas = ExtResource("2_bvjjl")
@@ -93,6 +94,9 @@ vertical_alignment = 1
 position = Vector2(322.49997, 82.5)
 scale = Vector2(0.9999995, 0.9999995)
 shape = SubResource("RectangleShape2D_bvjjl")
+
+[node name="interact_sound" type="AudioStreamPlayer" parent="." unique_id=1694934844]
+stream = ExtResource("4_7rlyh")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_exited" from="." to="." method="_on_body_exited"]

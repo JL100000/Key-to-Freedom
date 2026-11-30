@@ -3,9 +3,11 @@ extends CharacterBody2D
 @onready var nav_agent: = $NavigationAgent2D as NavigationAgent2D
 @onready var sprite = $AnimatedSprite2D
 @onready var death_screen: CanvasLayer = $"../DeathScreen"
+@onready var idle_sound: AudioStreamPlayer = $idle_sound
 const speed = 90
 
 func _ready() -> void:
+	idle_sound.play()
 	await get_tree().physics_frame
 	await get_tree().physics_frame
 	makepath()

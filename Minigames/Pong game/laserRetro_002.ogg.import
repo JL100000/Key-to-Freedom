@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dhbf5rxxn1vmb"
+path="res://.godot/imported/laserRetro_002.ogg-446b55f1865e12a9d23da4b03e9e78e2.oggvorbisstr"
+
+[deps]
+
+source_file="res://Minigames/Pong game/laserRetro_002.ogg"
+dest_files=["res://.godot/imported/laserRetro_002.ogg-446b55f1865e12a9d23da4b03e9e78e2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

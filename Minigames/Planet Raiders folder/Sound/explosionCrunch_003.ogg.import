@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d2a3xibehrg5x"
+path="res://.godot/imported/explosionCrunch_003.ogg-361f23c9dc0583815c14d5459ccb46ef.oggvorbisstr"
+
+[deps]
+
+source_file="res://Minigames/Planet Raiders folder/Sound/explosionCrunch_003.ogg"
+dest_files=["res://.godot/imported/explosionCrunch_003.ogg-361f23c9dc0583815c14d5459ccb46ef.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -2,7 +2,9 @@
 
 [ext_resource type="Script" uid="uid://c2d1iil0b6qmd" path="res://Minigames/Planet Raiders folder/Scripts/P.R_player.gd" id="1_o0s2i"]
 [ext_resource type="Texture2D" uid="uid://chynlof1io6fn" path="res://Minigames/Planet Raiders folder/Aesthetics/Spaceship.png" id="2_1wmkl"]
-[ext_resource type="AudioStream" uid="uid://cpc4aoqqktgsx" path="res://Minigames/Slime Quest/Aesthetics/kenney_new-platformer-pack-1.1/Sounds/sfx_disappear.ogg" id="3_vnoew"]
+[ext_resource type="AudioStream" uid="uid://d2a3xibehrg5x" path="res://Minigames/Planet Raiders folder/Sound/explosionCrunch_003.ogg" id="3_vnoew"]
+[ext_resource type="AudioStream" uid="uid://vl0k0eep3w4y" path="res://Minigames/Planet Raiders folder/Sound/laserRetro_000.ogg" id="4_72xtf"]
+[ext_resource type="AudioStream" uid="uid://ccplw56cshibp" path="res://Minigames/Planet Raiders folder/Sound/engineCircular_000.ogg" id="5_gvmuf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vnoew"]
 atlas = ExtResource("2_1wmkl")
@@ -70,5 +72,9 @@ polygon = PackedVector2Array(34, 2, 27, 8, 24, 10, 20, 10, -18, 29, -28, 29, -28
 stream = ExtResource("3_vnoew")
 
 [node name="shoot_sound" type="AudioStreamPlayer" parent="." unique_id=1542074825]
+stream = ExtResource("4_72xtf")
+
+[node name="engine_noise" type="AudioStreamPlayer" parent="." unique_id=2090328264]
+stream = ExtResource("5_gvmuf")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

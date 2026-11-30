@@ -4,6 +4,8 @@ signal player_killed
 @onready var explosion_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_explosion.tscn")
 @onready var death_sound: AudioStreamPlayer = $death_sound
 @onready var shoot_sound: AudioStreamPlayer = $shoot_sound
+@onready var engine_noise: AudioStreamPlayer = $engine_noise
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,14 +14,19 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	if Input.is_action_pressed("up") and position.y > 35:
+		engine_noise.play()
 		position.y -= 5
 	if Input.is_action_pressed("down") and position.y < 615:
+		engine_noise.play()
 		position.y += 5
 	if Input.is_action_pressed("right") and position.x < 900:
+		engine_noise.play()
 		position.x += 5
 	if Input.is_action_pressed("left") and position.x > 30:
+		engine_noise.play()
 		position.x -= 5
 	if Input.is_action_just_pressed("shoot"):
+		shoot_sound.play()
 		var laser = laser_prefab.instantiate()
 		laser.position = position
 		get_parent().add_child(laser)

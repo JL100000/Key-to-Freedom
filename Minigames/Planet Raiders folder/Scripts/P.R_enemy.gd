@@ -1,7 +1,7 @@
 extends Area2D
 class_name enemy
 @export var speed = 3
-@onready var explosion_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_explosion.tscn")
+@onready var enemy_explosion = preload("res://Minigames/Planet Raiders folder/Prefabs/enemy_explosion.tscn")
 @onready var laser_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_enemy_laser.tscn")
 @onready var shoot_sound: AudioStreamPlayer = $shoot_sound
 signal enemy_killed
@@ -16,7 +16,7 @@ func _process(delta):
 
 func _on_area_entered(area: Area2D) -> void:
 	if area is laser:
-		var explosion = explosion_prefab.instantiate()
+		var explosion = enemy_explosion.instantiate()
 		explosion.position = position
 		get_parent().add_child(explosion)
 		queue_free()

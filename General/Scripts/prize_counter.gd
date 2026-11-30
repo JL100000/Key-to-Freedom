@@ -5,6 +5,8 @@ signal key_delete
 @onready var label_2: Label = $Label2
 var player_is_in_key_range: bool = false
 @onready var label_3: Label = $Label3
+@onready var interact_sound: AudioStreamPlayer = $interact_sound
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	label.visible = false
@@ -25,6 +27,7 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "player":
 		animation.play("interact")
+		interact_sound.play()
 		player_is_in_key_range = true
 		if TokenManager.tokens >= 6:
 			if TokenManager.have_key == true:
