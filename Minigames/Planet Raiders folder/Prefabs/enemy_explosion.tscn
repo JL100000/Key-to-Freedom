@@ -9,9 +9,8 @@ point_count = 2
 [node name="enemy_explosion" type="Node2D" unique_id=1837439226]
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1931802493]
-amount = 20
+amount = 30
 texture = ExtResource("1_3bq1j")
-lifetime = 0.75
 one_shot = true
 explosiveness = 1.0
 randomness = 1.0
@@ -21,6 +20,5 @@ initial_velocity_min = 50.0
 initial_velocity_max = 100.0
 angular_velocity_min = -100.0
 angular_velocity_max = 100.0
-scale_amount_min = 0.25
-scale_amount_max = 0.75
+scale_amount_min = 0.5
 scale_amount_curve = SubResource("Curve_ajgdd")

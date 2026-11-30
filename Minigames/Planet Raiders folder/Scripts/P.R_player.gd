@@ -1,10 +1,12 @@
 extends Area2D
 signal player_killed
 @onready var laser_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_player_missile.tscn")
-@onready var explosion_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/P.R_explosion.tscn")
+@onready var explosion_prefab = preload("res://Minigames/Planet Raiders folder/Prefabs/enemy_explosion.tscn")
 @onready var death_sound: AudioStreamPlayer = $death_sound
 @onready var shoot_sound: AudioStreamPlayer = $shoot_sound
 @onready var engine_noise: AudioStreamPlayer = $engine_noise
+
+
 
 
 # Called when the node enters the scene tree for the first time.

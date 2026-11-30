@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dhbf5rxxn1vmb"
+path="res://.godot/imported/laserRetro_002.ogg-87e58e582cbecc972ab1d5cce71e860a.oggvorbisstr"
+
+[deps]
+
+source_file="res://Minigames/Planet Raiders folder/Sound/laserRetro_002.ogg"
+dest_files=["res://.godot/imported/laserRetro_002.ogg-87e58e582cbecc972ab1d5cce71e860a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

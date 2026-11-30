@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://h6qg5q7kts0f" path="res://Minigames/Planet Raiders folder/Scripts/P.R_enemy.gd" id="1_jiwlb"]
 [ext_resource type="Texture2D" uid="uid://bcdw4w4rhlgbo" path="res://Minigames/Planet Raiders folder/Aesthetics/Space_Enemy.png" id="2_jiwlb"]
-[ext_resource type="AudioStream" uid="uid://dhbf5rxxn1vmb" path="res://Minigames/Pong game/laserRetro_002.ogg" id="3_w1b42"]
+[ext_resource type="AudioStream" uid="uid://dhbf5rxxn1vmb" path="res://Minigames/Planet Raiders folder/Sound/laserRetro_002.ogg" id="3_w1b42"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_w1b42"]
 atlas = ExtResource("2_jiwlb")
