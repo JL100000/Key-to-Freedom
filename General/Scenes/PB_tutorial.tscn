@@ -5,17 +5,24 @@
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_35moc"]
 [ext_resource type="Texture2D" uid="uid://wvlwis8g7d8" path="res://Minigames/Pack Bros folder/Aesthetics/PakBro Arcade Machine (1).png" id="4_35moc"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_t8ir5"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_35moc"]
 atlas = ExtResource("4_35moc")
 region = Rect2(0, 0, 960, 960)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8ir5"]
+atlas = ExtResource("4_35moc")
+region = Rect2(960, 0, 960, 960)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6iaju"]
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_35moc")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_t8ir5")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -81,6 +88,7 @@ If you can survive for 60 seconds, you earn a token."
 position = Vector2(1027, 432)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_6iaju")
+autoplay = "default"
 
 [node name="Label5" type="Label" parent="." unique_id=1737385902]
 offset_left = 312.0

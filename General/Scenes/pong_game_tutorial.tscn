@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://bicyl8p85y43p"]
+
+[ext_resource type="Script" uid="uid://cyg2i7c2qx5rx" path="res://General/Scripts/tgb_tutorial.gd" id="1_4krt0"]
+[ext_resource type="Texture2D" uid="uid://611bg8k7wtmp" path="res://General/Aesthetics/Art/1.jpg" id="2_oqrj2"]
+[ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_7o0x4"]
+[ext_resource type="Texture2D" uid="uid://dnya8i04xl1ql" path="res://Minigames/Pong game/Asthetics/Pongtable.png" id="4_jfcb5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4krt0"]
+atlas = ExtResource("4_jfcb5")
+region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0fmee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4krt0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Pong_game_tutorial" type="Node2D" unique_id=1916784048]
+script = ExtResource("1_4krt0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=92696718]
+position = Vector2(575.99994, 324.00003)
+scale = Vector2(1.210084, 1.8000001)
+texture = ExtResource("2_oqrj2")
+
+[node name="Button" type="Button" parent="." unique_id=337024457]
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_fonts/font = ExtResource("3_7o0x4")
+theme_override_font_sizes/font_size = 35
+text = "Back"
+
+[node name="Label" type="Label" parent="." unique_id=894439095]
+offset_left = 192.0
+offset_top = 48.0
+offset_right = 961.0
+offset_bottom = 128.0
+theme_override_fonts/font = ExtResource("3_7o0x4")
+theme_override_font_sizes/font_size = 60
+text = "Pong game Tutorial"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1171422156]
+offset_left = 421.0
+offset_top = 160.0
+offset_right = 731.0
+offset_bottom = 211.0
+theme_override_fonts/font = ExtResource("3_7o0x4")
+theme_override_font_sizes/font_size = 40
+text = "Aim of the game"
+
+[node name="Label4" type="Label" parent="." unique_id=808000348]
+offset_left = 492.0
+offset_top = 408.0
+offset_right = 660.0
+offset_bottom = 459.0
+theme_override_fonts/font = ExtResource("3_7o0x4")
+theme_override_font_sizes/font_size = 40
+text = "Controls"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=710002983]
+offset_left = 94.0
+offset_top = 216.0
+offset_right = 1058.0
+offset_bottom = 318.0
+theme_override_fonts/font = ExtResource("3_7o0x4")
+theme_override_font_sizes/font_size = 25
+text = "The aim of the game is to beat an ai opponent by getting the ball past
+it three times. Each time you get the ball past the ai, you receive a 
+point. The game finishes after you get three points.
+ If you can win 3 points first, you receive a token."
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1150797169]
+position = Vector2(928, 384)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_0fmee")
+
+[node name="Label5" type="Label" parent="." unique_id=724931441]
+offset_left = 152.0
+offset_top = 472.0
+offset_right = 1000.0
+offset_bottom = 574.0
+theme_override_fonts/font = ExtResource("3_7o0x4")
+theme_override_font_sizes/font_size = 25
+text = "W or the up  arrow to move up
+S or the down arrow to move down"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

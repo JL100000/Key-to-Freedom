@@ -3,19 +3,26 @@
 [ext_resource type="Script" uid="uid://cdb6l6p3dwc7p" path="res://General/Scripts/pr_tutorial.gd" id="1_23w06"]
 [ext_resource type="Texture2D" uid="uid://611bg8k7wtmp" path="res://General/Aesthetics/Art/1.jpg" id="1_65wqg"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_fkitc"]
-[ext_resource type="Texture2D" uid="uid://bqbjx0ifvt55t" path="res://Minigames/Planet Raiders folder/Aesthetics/PlanetRaiders_Arcade_Machine (1).png" id="4_fkitc"]
+[ext_resource type="Texture2D" uid="uid://q418ltydp8em" path="res://Minigames/Planet Raiders folder/Aesthetics/PlanetRaiders_Arcade_Machine.png" id="4_fkitc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f6a7h"]
 atlas = ExtResource("4_fkitc")
 region = Rect2(0, 0, 640, 640)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bx5o3"]
+atlas = ExtResource("4_fkitc")
+region = Rect2(0, 640, 640, 640)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_bx5o3"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_f6a7h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bx5o3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -82,6 +89,7 @@ vertical_alignment = 1
 position = Vector2(1027, 432.00003)
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_bx5o3")
+autoplay = "default"
 
 [node name="Label5" type="Label" parent="." unique_id=1999002505]
 offset_left = 328.0
