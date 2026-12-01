@@ -3,19 +3,26 @@
 [ext_resource type="Script" uid="uid://b0xa5l2c0ejes" path="res://General/Scripts/sq_tutorial.gd" id="1_ailc6"]
 [ext_resource type="Texture2D" uid="uid://611bg8k7wtmp" path="res://General/Aesthetics/Art/1.jpg" id="1_oh426"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_ul01u"]
-[ext_resource type="Texture2D" uid="uid://top3pxpi0st0" path="res://Minigames/Slime Quest 2/Asthetics/Slime_Quest_Arcade_Machine.png" id="4_ul01u"]
+[ext_resource type="Texture2D" uid="uid://l831k4eb5vgw" path="res://Minigames/Slime Quest/Aesthetics/Slime_Quest_Arcade_Machine.png" id="4_ul01u"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ss63a"]
 atlas = ExtResource("4_ul01u")
 region = Rect2(0, 0, 960, 960)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_aljla"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_aljla"]
+atlas = ExtResource("4_ul01u")
+region = Rect2(960, 0, 960, 960)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_trquj"]
 animations = [{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ss63a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aljla")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -81,7 +88,8 @@ vertical_alignment = 1
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1150797169]
 position = Vector2(1027, 432)
 scale = Vector2(0.5, 0.5)
-sprite_frames = SubResource("SpriteFrames_aljla")
+sprite_frames = SubResource("SpriteFrames_trquj")
+autoplay = "default"
 
 [node name="Label5" type="Label" parent="." unique_id=724931441]
 offset_left = 152.0

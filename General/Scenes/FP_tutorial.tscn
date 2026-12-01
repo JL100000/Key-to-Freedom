@@ -5,6 +5,10 @@
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="3_ev0ba"]
 [ext_resource type="Texture2D" uid="uid://cyltfuvceibf" path="res://Minigames/Flying Parrot folder/Aesthetics/FlyingParrot Arcade_Machine.png" id="4_ev0ba"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ev0ba"]
+atlas = ExtResource("4_ev0ba")
+region = Rect2(0, 0, 640, 640)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_xgcin"]
 atlas = ExtResource("4_ev0ba")
 region = Rect2(640, 0, 640, 640)
@@ -13,9 +17,12 @@ region = Rect2(640, 0, 640, 640)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_ev0ba")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_xgcin")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -95,5 +102,6 @@ vertical_alignment = 1
 position = Vector2(1027, 432.00003)
 scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_unufn")
+autoplay = "default"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

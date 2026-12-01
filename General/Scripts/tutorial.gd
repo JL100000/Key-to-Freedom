@@ -18,3 +18,18 @@ func _on_button_4_pressed() -> void:
 
 func _on_button_5_pressed() -> void:
 	get_tree().change_scene_to_file("res://General/Scenes/FP_tutorial.tscn")
+
+
+func _on_button_6_pressed() -> void:
+	get_tree().change_scene_to_file("res://General/Scenes/sq2_tutorial.tscn")
+
+
+func _on_button_7_pressed() -> void:
+	get_tree().change_scene_to_file("res://General/Scenes/tgb_tutorial.tscn")
+
+func _on_button_8_pressed() -> void:
+	get_tree().change_scene_to_file("res://General/Scenes/pool_game_tutorial.tscn")
+
+
+func _on_button_9_pressed() -> void:
+	get_tree().change_scene_to_file("res://General/Scenes/pong_game_tutorial.tscn")
