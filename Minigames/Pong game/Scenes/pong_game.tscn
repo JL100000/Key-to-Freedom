@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://c80mpi261xeid" path="res://General/Scenes/win_screen_1.tscn" id="8_htpsm"]
 [ext_resource type="PackedScene" uid="uid://d1yokmeyoxgtc" path="res://General/Scenes/lose_screen.tscn" id="9_htpsm"]
 [ext_resource type="AudioStream" uid="uid://duo2wixdjdkoy" path="res://Minigames/Slime Quest 2/Sound/The_Lonely_Almond (2).mp3" id="10_ktyjf"]
+[ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="11_bwoup"]
 
 [node name="pong_game" type="Node2D" unique_id=1494256591]
 script = ExtResource("1_o1q40")
@@ -56,3 +57,14 @@ default_color = Color(1, 0, 0, 0)
 
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=1464411933]
 stream = ExtResource("10_ktyjf")
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=175312123]
+
+[node name="Button" type="Button" parent="CanvasLayer3" unique_id=1844130849]
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_fonts/font = ExtResource("11_bwoup")
+theme_override_font_sizes/font_size = 35
+text = "Back"
+
+[connection signal="pressed" from="CanvasLayer3/Button" to="." method="_on_button_pressed"]
