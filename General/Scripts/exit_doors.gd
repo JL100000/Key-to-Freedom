@@ -26,6 +26,7 @@ func _process(delta: float) -> void:
 		animation_2.play("unlocked")
 		label.visible = false
 		label_2.visible = true
+		
 
 
 func _on_body_entered(body: Node2D) -> void:
@@ -43,3 +44,4 @@ func _on_body_exited(body: Node2D) -> void:
 	label_2.visible = false
 	animation_1.play("locked")
 	animation_2.play("locked")
+	unlock_door = false

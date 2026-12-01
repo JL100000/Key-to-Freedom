@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dk8jsdd0u82gy"]
+
+[ext_resource type="FontFile" uid="uid://b18htet3sht27" path="res://General/Aesthetics/Fonts/capitol_city/capitolcity.ttf" id="1_4lkuy"]
+[ext_resource type="Script" uid="uid://c57wujlmxu6ru" path="res://Minigames/Pack Bros folder/Scripts/direction_label.gd" id="2_lxmk3"]
+
+[sub_resource type="Theme" id="Theme_2sw4l"]
+default_font = ExtResource("1_4lkuy")
+
+[sub_resource type="Animation" id="Animation_qbh5t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_lxmk3"]
+resource_name = "fade_in"
+length = 2.8333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.03333336, 0.6, 2.2, 2.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.88235295), Color(1, 1, 1, 0.88235295), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qbh5t"]
+_data = {
+&"RESET": SubResource("Animation_qbh5t"),
+&"fade_in": SubResource("Animation_lxmk3")
+}
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1309469402]
+
+[node name="direction_label" type="RichTextLabel" parent="." unique_id=847735003]
+modulate = Color(1, 1, 1, 0)
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 1148.0
+offset_bottom = 131.0
+theme = SubResource("Theme_2sw4l")
+theme_override_font_sizes/normal_font_size = 75
+text = "Evade PakBro For One Minute"
+horizontal_alignment = 1
+script = ExtResource("2_lxmk3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="direction_label" unique_id=1764536720]
+libraries/ = SubResource("AnimationLibrary_qbh5t")
