@@ -8,7 +8,7 @@ extends CharacterBody2D
 @onready var death_sound: AudioStreamPlayer = $death_sound
 @onready var explosion = preload("res://Minigames/Slime Quest/Prefabs/S.Q_explosion.tscn")
 @onready var spike_explosion = preload("res://Minigames/Slime Quest/Prefabs/S.Q_spike_explosion.tscn")
-
+var gravity = 980.0
 
 
 
@@ -30,7 +30,7 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	get_tree().paused = false
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity.y += gravity * delta
 	#Handles respawn
 	if position.y > 850:
 		respawn()

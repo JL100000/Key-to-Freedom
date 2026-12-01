@@ -5,7 +5,7 @@ extends CharacterBody2D
 @onready var win_screen_1: CanvasLayer = $"../WinScreen_1"
 @onready var animation : AnimatedSprite2D = $AnimatedSprite2D
 @onready var jump_sound: AudioStreamPlayer = $jump_sound
-
+var gravity = 980.0
 var Checkpoint_Manager
 var facing_directon = 1
 const SPEED = 300.0
@@ -21,7 +21,7 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	get_tree().paused = false
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity.y += gravity * delta
 	#Handles respawn
 	if position.y > 500:
 		respawn()
