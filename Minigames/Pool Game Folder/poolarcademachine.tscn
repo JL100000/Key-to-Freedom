@@ -54,7 +54,7 @@ offset_right = 52.0
 offset_bottom = -71.0
 theme_override_fonts/font = ExtResource("3_0isn8")
 theme_override_font_sizes/font_size = 15
-text = "Pong Game"
+text = "Pool Table"
 horizontal_alignment = 1
 vertical_alignment = 1
 

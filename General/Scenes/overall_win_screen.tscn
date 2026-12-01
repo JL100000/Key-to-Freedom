@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://xgx2um051c2g" path="res://General/Scripts/overall_win_screen.gd" id="1_7e87d"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="2_5xod1"]
 
+[sub_resource type="Theme" id="Theme_ajgdd"]
+default_font = ExtResource("2_5xod1")
+
 [node name="OverallWinScreen" type="CanvasLayer" unique_id=1584049398]
 process_mode = 3
 script = ExtResource("1_7e87d")
@@ -11,6 +14,7 @@ script = ExtResource("1_7e87d")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_bottom = 7.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -44,6 +48,18 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("2_5xod1")
 theme_override_font_sizes/font_size = 30
 text = "Play again from the start"
+
+[node name="moral" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=832483523]
+layout_mode = 2
+theme = SubResource("Theme_ajgdd")
+theme_override_font_sizes/font_size = 30
+text = "\"And so the expedition comes to an conclusion... Each game
+represented a different experience, a different challenge,
+a different story to learn from. But there is a important 
+lesson to learn from this... When we spend most of our lives
+immersed in other peoples stories we forget to play the 
+most important one of all: Our own.
+So go out there, and start playing your own story.\""
 
 [connection signal="pressed" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/continue_playing" to="." method="_on_continue_playing_pressed"]
 [connection signal="pressed" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Play again" to="." method="_on_play_again_pressed"]
