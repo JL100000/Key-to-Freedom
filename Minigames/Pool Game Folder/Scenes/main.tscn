@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://dq0o0qnwrbpc1" path="res://General/Scenes/win_screen.tscn" id="9_do5vb"]
 [ext_resource type="PackedScene" uid="uid://d1yokmeyoxgtc" path="res://General/Scenes/lose_screen.tscn" id="10_g6m13"]
 [ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="11_qbq5c"]
+[ext_resource type="AudioStream" uid="uid://bpihgxwft2nr7" path="res://Minigames/Pool Game Folder/Sound/Music_Composition_Task__Azariah.mp3" id="12_do5vb"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4bltt"]
 
@@ -78,6 +79,10 @@ offset_bottom = 8.0
 theme_override_fonts/font = ExtResource("11_qbq5c")
 theme_override_font_sizes/font_size = 35
 text = "Back"
+
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1646171398]
+stream = ExtResource("12_do5vb")
+parameters/looping = true
 
 [connection signal="shoot" from="Cue" to="." method="_on_cue_shoot"]
 [connection signal="pressed" from="CanvasLayer3/Button" to="." method="_on_button_pressed"]

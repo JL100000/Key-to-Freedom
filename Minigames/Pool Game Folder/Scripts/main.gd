@@ -5,6 +5,7 @@ extends Node2D
 @onready var death_screen: CanvasLayer = $DeathScreen
 @onready var lose_screen: CanvasLayer = $LoseScreen
 @onready var win_screen: CanvasLayer = $WinScreen
+@onready var music: AudioStreamPlayer = $music
 
 #game variables
 var ball_images := []
@@ -21,6 +22,7 @@ var shots : int
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	load_images()
+	music.play()
 	new_game()
 	$Table/Pockets.body_entered.connect(potted_ball)
 
