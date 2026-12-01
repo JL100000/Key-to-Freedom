@@ -41,6 +41,7 @@
 [ext_resource type="PackedScene" uid="uid://dbm3qxw6ojypf" path="res://General/Prefabs/fire.tscn" id="39_stxoi"]
 [ext_resource type="PackedScene" uid="uid://ckft58cuosdhm" path="res://General/Prefabs/rain.tscn" id="40_w8tgu"]
 [ext_resource type="AudioStream" uid="uid://b3hjvf2ccu8la" path="res://General/Sound/The_Key_To_Freedom_Music_Score.mp3" id="41_aa8m6"]
+[ext_resource type="PackedScene" uid="uid://lsrjp6vv2xqw" path="res://Minigames/Pool Game Folder/poolarcademachine.tscn" id="42_wgng0"]
 
 [sub_resource type="Animation" id="Animation_3h0sf"]
 length = 0.001
@@ -1023,6 +1024,11 @@ position = Vector2(1744, -205)
 position = Vector2(1641, -219.00002)
 scale = Vector2(0.25, 2.5)
 
+[node name="Arcade_blockade11" parent="." unique_id=905922758 instance=ExtResource("28_ujebq")]
+z_index = 1
+position = Vector2(1641, 357)
+scale = Vector2(0.25, 2.5)
+
 [node name="fire" parent="." unique_id=839511561 instance=ExtResource("39_stxoi")]
 z_index = 3
 position = Vector2(2221, -76)
@@ -1048,5 +1054,8 @@ z_index = -1
 position = Vector2(2134, 90)
 scale = Vector2(0.4, 0.38750002)
 texture = ExtResource("13_35l5y")
+
+[node name="poolarcademachine" parent="." unique_id=1320341218 instance=ExtResource("42_wgng0")]
+position = Vector2(1744, 374)
 
 [connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]

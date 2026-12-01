@@ -1,11 +1,11 @@
 extends Node2D
-
 @export var ball_scene : PackedScene
 @onready var win_screen_1: CanvasLayer = $WinScreen_1
 @onready var win_screen_2: CanvasLayer = $WinScreen_2
 @onready var death_screen: CanvasLayer = $DeathScreen
 @onready var lose_screen: CanvasLayer = $LoseScreen
 @onready var win_screen: CanvasLayer = $WinScreen
+
 #game variables
 var ball_images := []
 var cue_ball
@@ -24,10 +24,9 @@ func _ready():
 	new_game()
 	$Table/Pockets.body_entered.connect(potted_ball)
 
-
 func load_images():
 	for i in range(1, 17, 1):
-		var filename = str("res://assets/ball_", i, ".png")
+		var filename = str("res://Minigames/Pool Game Folder/Aesthetics/ball_", i, ".png")
 		var ball_image = load(filename)
 		ball_images.append(ball_image)
 
@@ -48,6 +47,7 @@ func new_game():
 	death_screen.hide()
 	win_screen_1.hide()
 	lose_screen.hide()
+
 
 func clear_balls():
 	get_tree().call_group("balls", "queue_free")
@@ -160,5 +160,7 @@ func game_over(outcome):
 	else:
 		if lose_screen:
 			lose_screen.show()
-		
-		
+
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://General/Scenes/arcade.tscn")

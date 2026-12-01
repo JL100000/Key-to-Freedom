@@ -10,12 +10,16 @@
 [ext_resource type="PackedScene" uid="uid://cxcn4jjjn7nne" path="res://General/Scenes/death_screen.tscn" id="8_qbq5c"]
 [ext_resource type="PackedScene" uid="uid://dq0o0qnwrbpc1" path="res://General/Scenes/win_screen.tscn" id="9_do5vb"]
 [ext_resource type="PackedScene" uid="uid://d1yokmeyoxgtc" path="res://General/Scenes/lose_screen.tscn" id="10_g6m13"]
+[ext_resource type="FontFile" uid="uid://boo3bnse7kbut" path="res://General/Aesthetics/Fonts/capitol_city/capitolcitysemistraight.ttf" id="11_qbq5c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4bltt"]
 
 [node name="Main" type="Node2D" unique_id=681456452]
 script = ExtResource("1_y4jwc")
 ball_scene = ExtResource("2_5beur")
 
 [node name="Table" parent="." unique_id=532753999 instance=ExtResource("1_f78og")]
+z_index = -2
 
 [node name="PottedPanel" type="Panel" parent="." unique_id=606648827]
 offset_top = 590.0
@@ -48,10 +52,12 @@ offset_left = 191.0
 offset_top = 147.0
 offset_right = 291.0
 offset_bottom = 177.0
+theme_override_styles/background = SubResource("StyleBoxFlat_4bltt")
 show_percentage = false
 script = ExtResource("4_xjowx")
 
 [node name="Cue" parent="." unique_id=265941959 instance=ExtResource("5_bjxam")]
+z_index = -1
 position = Vector2(191, 147)
 
 [node name="WinScreen_1" parent="." unique_id=1584049398 instance=ExtResource("6_57g8c")]
@@ -64,4 +70,14 @@ position = Vector2(191, 147)
 
 [node name="LoseScreen" parent="." unique_id=557136467 instance=ExtResource("10_g6m13")]
 
+[node name="CanvasLayer3" type="CanvasLayer" parent="." unique_id=1486732847]
+
+[node name="Button" type="Button" parent="CanvasLayer3" unique_id=1946959346]
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_fonts/font = ExtResource("11_qbq5c")
+theme_override_font_sizes/font_size = 35
+text = "Back"
+
 [connection signal="shoot" from="Cue" to="." method="_on_cue_shoot"]
+[connection signal="pressed" from="CanvasLayer3/Button" to="." method="_on_button_pressed"]

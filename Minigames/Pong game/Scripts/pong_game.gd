@@ -115,3 +115,7 @@ func simulate_ball_movement(seconds: float = 3.0):
 	if paddle_two.is_ai:
 		paddle_two.ai_target_ypos = ball_pos.y
 	update_l2d(points)
+
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://General/Scenes/arcade.tscn")
