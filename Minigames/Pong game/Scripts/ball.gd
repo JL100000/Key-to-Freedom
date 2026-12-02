@@ -23,7 +23,7 @@ func _physics_process(delta: float) -> void:
 			velocity = move_dir * speed
 		else:
 			velocity = Vector2.ZERO
-		
+		#Handles ball movement and spawn
 	else:
 		velocity = move_dir * speed
 	var collided = move_and_slide()
@@ -37,13 +37,13 @@ func bounce_from_paddle(paddle_y_pos, paddle_height):
 	move_dir.x *= -1
 	speed += speed_increase_per_bounce
 	bounced.emit()
-	
+	#Handles ball increasing speed every time it bounces
 func reset(reset_pos):
 	global_position = reset_pos
 	speed = START_SPEED
 	move_dir.x = [-1, 1].pick_random()
 	move_dir.y = randf() * [-1, 1].pick_random()
 	active = false
-	
+	#resests the ball settings
 func get_size():
 	return cshape.shape.get_rect().size

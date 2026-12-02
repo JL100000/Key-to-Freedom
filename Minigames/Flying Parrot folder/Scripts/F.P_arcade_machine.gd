@@ -12,7 +12,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if is_player_inside == true and Input.is_action_just_pressed("interact"):
 		get_tree().change_scene_to_file("res://Minigames/Flying Parrot folder/Scenes/F.P_scene.tscn")
-
+#Takes you to the flying parrot game
 
 
 
@@ -23,6 +23,7 @@ func _on_body_entered(body: Node2D) -> void:
 		label.visible = true
 		label_2.visible = true
 		interact_sound.play()
+		#If the arcade player in within the machine then the variable is true, the interact animation plays and interact sound can play as well.
 
 
 func _on_body_exited(body: Node2D) -> void:
@@ -30,3 +31,4 @@ func _on_body_exited(body: Node2D) -> void:
 	animation.play("idle")
 	label.visible = false
 	label_2.visible = false
+	#If player is not inside the variable to enter is false and the idle animation plays.

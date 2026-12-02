@@ -18,6 +18,7 @@ func _physics_process(_delta: float) -> void:
 	move_and_slide()
 	if velocity.x != 0:
 		sprite.flip_h = velocity.x < 0
+		#changes its direction depending on the closest path.
 
 func makepath() -> void:
 	nav_agent.target_position = player.global_position
@@ -29,3 +30,4 @@ func _on_navigation_agent_2d_target_reached() -> void:
 	get_tree().paused = true
 	if death_screen:
 		death_screen.show() 
+		#Kills you when it reaches you and pauses the game

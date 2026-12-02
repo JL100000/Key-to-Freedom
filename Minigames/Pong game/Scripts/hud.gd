@@ -2,7 +2,7 @@ extends Control
 
 @onready var left_score = $leftscore
 @onready var right_score = $rightscore
-
+#Handles the pong scoring
 func set_new_score(score):
 	left_score.text = str(score.x)
 	right_score.text = str(score.y)

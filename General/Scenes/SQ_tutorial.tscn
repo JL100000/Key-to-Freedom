@@ -64,9 +64,9 @@ text = "Aim of the game"
 
 [node name="Label4" type="Label" parent="." unique_id=808000348]
 offset_left = 492.0
-offset_top = 408.0
+offset_top = 423.0
 offset_right = 660.0
-offset_bottom = 459.0
+offset_bottom = 474.0
 theme_override_fonts/font = ExtResource("3_ul01u")
 theme_override_font_sizes/font_size = 40
 text = "Controls"
@@ -80,9 +80,12 @@ offset_right = 1058.0
 offset_bottom = 318.0
 theme_override_fonts/font = ExtResource("3_ul01u")
 theme_override_font_sizes/font_size = 25
-text = "The aim of the game is to climb the volcano and make it to the portal at the top.
- You can die from either hitting the spikes for falling into the lava. 
-If you can make it to the portual, you receive a token."
+text = "The aim of the game is to climb the volcano and make it to the portal at the top. 
+ You can die from either hitting the spikes or falling into the lava. 
+If you can make it to the portual, you receive a token.
+A very important thing to note is how velocity and jump works. You may 
+not jump a height more than 2 blocks but can jump a great horizonatal
+distance when you apply velocity."
 vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1150797169]
@@ -93,9 +96,9 @@ autoplay = "default"
 
 [node name="Label5" type="Label" parent="." unique_id=724931441]
 offset_left = 152.0
-offset_top = 472.0
+offset_top = 488.0
 offset_right = 1000.0
-offset_bottom = 574.0
+offset_bottom = 590.0
 theme_override_fonts/font = ExtResource("3_ul01u")
 theme_override_font_sizes/font_size = 25
 text = "Space to jump

@@ -12,7 +12,7 @@ func _ready() -> void:
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://General/Scenes/arcade.tscn")
-
+#Just the back button when you want to go back to the arcade
 func _on_win_timer_timeout() -> void:
 	if TokenManager.pack_bro_won == true:
 		get_tree().paused = true
@@ -24,3 +24,4 @@ func _on_win_timer_timeout() -> void:
 		TokenManager.pack_bro_won = true
 		if win_screen:
 			win_screen.show()
+			#Handles win and lose

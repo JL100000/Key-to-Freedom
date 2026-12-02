@@ -73,7 +73,7 @@ offset_bottom = -315.0
 theme_override_fonts/font = ExtResource("3_bvjjl")
 theme_override_font_sizes/font_size = 32
 text = "You don't have enough tokens to buy the key! 
-You need more tokens!"
+You need 6 tokens!"
 horizontal_alignment = 1
 vertical_alignment = 1
 

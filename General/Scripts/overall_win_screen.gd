@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 
 
 func _on_continue_playing_pressed() -> void:
-
+#Just continues the game smoothly when you press continue playing
 	TokenManager.unlocked_door = false
 	TokenManager.play_again = 1
 	hide()
@@ -21,7 +21,7 @@ func _on_continue_playing_pressed() -> void:
 
 
 func _on_play_again_pressed() -> void:
-
+#resets all the score when play again is pressed
 	TokenManager.four_tokens = false
 	TokenManager.unlocked_door = false
 	TokenManager.tokens = 0

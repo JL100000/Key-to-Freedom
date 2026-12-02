@@ -12,6 +12,7 @@ func _ready() -> void:
 	start_delay.start()
 	await start_delay.timeout
 	TokenManager.active = true
+	#This creates a delay for the start so you are prepared and gets the score ready.
 
 
 
@@ -31,7 +32,7 @@ func _process(delta: float) -> void:
 			TokenManager.flying_parrot_won = true
 			if win_screen:
 				win_screen.show()
-
+#Handles win and lose.
 
 func _on_timer_timeout() -> void:
 	var tubesInstance = tubes.instantiate()
@@ -39,8 +40,9 @@ func _on_timer_timeout() -> void:
 	tubesInstance.position.y = randi_range(-250,30)
 	add_child(tubesInstance)
 	$Timer.start()
-	
+	#This helps with the random spawning of the tubes.
 
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://General/Scenes/arcade.tscn")
+	#Just the back button that takes you back to the main arcade.

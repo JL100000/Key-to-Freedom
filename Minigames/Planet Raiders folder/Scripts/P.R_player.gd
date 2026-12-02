@@ -27,14 +27,14 @@ func _process(delta: float) -> void:
 	if Input.is_action_pressed("left") and position.x > 30:
 		engine_noise.play()
 		position.x -= 5
+		#The general movement speed mechanics. Nothing too special
 	if Input.is_action_just_pressed("shoot"):
 		shoot_sound.play()
 		var laser = laser_prefab.instantiate()
 		laser.position = position
 		get_parent().add_child(laser)
 		laser.add_to_group("missiles")
-		#$AudioStreamPlayer.play()
-
+#This just creates a laser and shoots it for the player when the action is pressed
 
 func _on_area_entered(area: Area2D) -> void:
 	if area is enemy_laser:
@@ -44,3 +44,4 @@ func _on_area_entered(area: Area2D) -> void:
 		get_parent().add_child(explosion)
 		queue_free()
 		player_killed.emit()
+#If an enemy hits the player it kills itself ending the game and creating an explosion.

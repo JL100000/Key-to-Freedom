@@ -23,6 +23,7 @@ func _process(delta: float) -> void:
 			label_3.visible = true
 			TokenManager.four_tokens = true
 			TokenManager.have_key = true
+			#If you have enough tokens you may obtain the key making the hae key = true which allows you to win the game
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "player":
@@ -38,12 +39,11 @@ func _on_body_entered(body: Node2D) -> void:
 				label.visible = true
 				label_2.visible = false
 				label_3.visible = false
-
 		elif TokenManager.tokens < 6:
 			label.visible = false
 			label_2.visible = true
 			label_3.visible = false
-
+#Gives direction depending on whether you need more tokens, have the key, have enough tokes etc
 
 
 func _on_body_exited(body: Node2D) -> void:
@@ -53,3 +53,4 @@ func _on_body_exited(body: Node2D) -> void:
 		label_2.visible = false
 		label_3.visible = false
 		player_is_in_key_range = false
+		#Removes labels and plays idle animation
