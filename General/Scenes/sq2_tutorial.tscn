@@ -84,6 +84,8 @@ text = "Now that you are out of the volcano, you need to reach the next portal b
 crossing over a lava lake and escape through a series of passages.
  You can die from either hitting the spikes for falling into the lava. 
 If you can make it to the portal, you receive a token.
+You may not jump a vertical height of 2 blocks but can jump a great
+vertical distance apply velocity.
 "
 vertical_alignment = 1
 

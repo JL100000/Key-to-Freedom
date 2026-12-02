@@ -83,6 +83,9 @@ theme_override_font_sizes/font_size = 25
 text = "The aim of the game is to climb the volcano and make it to the portal at the top. 
  You can die from either hitting the spikes or falling into the lava. 
 If you can make it to the portual, you receive a token.
+You may not jump a vertical height of 2 blocks but can jump a great
+vertical distance apply velocity.
+
 
 "
 vertical_alignment = 1
