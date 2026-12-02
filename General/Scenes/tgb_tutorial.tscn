@@ -82,7 +82,7 @@ theme_override_fonts/font = ExtResource("3_erapc")
 theme_override_font_sizes/font_size = 25
 text = "The aim of the game is to make your way through a series of jumps and 
 platforms to reach the Golden Banana. You die from falling into the 
-water below. If you can make it to the banana, you receive a token."
+water below. If you make it to the banana, you receive a token."
 vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1150797169]
