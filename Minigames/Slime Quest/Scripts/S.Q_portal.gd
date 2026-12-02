@@ -25,3 +25,4 @@ func _on_player_won():
 		TokenManager.slime_quest_won = true
 		if win_screen_3:
 			win_screen_3.show()
+#handles win and lose of the game as well as token earned

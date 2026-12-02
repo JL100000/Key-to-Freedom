@@ -3,7 +3,7 @@ extends CharacterBody2D
 var speed = 1.9
 
 func _physics_process(delta: float) -> void:
-	#ensures that travelling dioagonally does not add extra speed by changing speed using speed/1.3 and changing back to normal speed while running straight
+	#Ensures that travelling dioagonally does not add extra speed by changing speed using speed/1.3 and changing back to normal speed while running straight
 	if (Input.is_action_pressed("up") or Input.is_action_pressed("down")) and (Input.is_action_pressed("right") or Input.is_action_pressed("left")):
 		speed = 1.35
 	else:

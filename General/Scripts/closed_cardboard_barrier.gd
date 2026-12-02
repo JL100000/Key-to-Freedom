@@ -11,7 +11,7 @@ var is_player_inside: bool = false
 func _ready() -> void:
 	if global_position in Boxtracker.destroyed_boxes:
 		queue_free()
-
+	#If the global position has been added below to the boxtracker list then it destroys itself and does not respawn even when the scene reloads
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

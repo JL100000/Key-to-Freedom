@@ -16,7 +16,7 @@ func _process(delta: float) -> void:
 		Gamedate.has_checkpoint = false
 		Gamedate.checkpoint = Vector2.ZERO
 		get_tree().change_scene_to_file("res://Minigames/Slime Quest 2/Scenes/S.Q.2_scene.tscn")
-
+##If player is inside and presses E takes them to the game and resets checkpoints
 #Need to change all body entered code to player only
 func _on_body_entered(body: Node2D) -> void:
 	if body is arcade_player:
@@ -31,7 +31,7 @@ func _on_body_entered(body: Node2D) -> void:
 		#animation.play("idle")
 		#label.visible = false
 		#label_2.visible = false
-
+#Ignore this code is not useful anymore
 
 func _on_body_exited(body: Node2D) -> void:
 	is_player_inside = false
@@ -39,3 +39,4 @@ func _on_body_exited(body: Node2D) -> void:
 	label.visible = false
 	label_2.visible = false
 	TokenManager.in_slime_quest = false
+#Makes the variable false and therefore unable to enter at the wrong times

@@ -69,7 +69,7 @@ offset_right = 1106.0
 offset_bottom = 400.0
 theme_override_fonts/font = ExtResource("3_ev0ba")
 theme_override_font_sizes/font_size = 25
-text = "The aim of the game is to make it through 20 trees, each of which are worth 100 points. 
+text = "The aim of the game is to make it through 30 trees, each of which are worth 100 points. 
 There is a gap in the tree that is large enough for the bird to fit through. 
 You can die from flying too low, flying too high, or colliding with a tree.
 If you successfully get through 20 trees, you will receive a token."

@@ -23,7 +23,7 @@ func _process(delta: float) -> void:
 		#The two lines below ensure that previous checkpoints from other affected games are not carried into this one
 		Gamedate.has_checkpoint = false
 		Gamedate.checkpoint = Vector2.ZERO
-
+#If player is inside and presses E takes them to the game. Also resets the checkpoints when entering for the first time
 
 
 
@@ -44,7 +44,7 @@ func _on_body_entered(body: Node2D) -> void:
 		#animation.play("idle")
 		#label.visible = false
 		#label_2.visible = false
-
+#Ignore the code not needed but preserved just in case
 
 func _on_body_exited(body: Node2D) -> void:
 	is_player_inside = false
@@ -52,3 +52,4 @@ func _on_body_exited(body: Node2D) -> void:
 	label.visible = false
 	label_2.visible = false
 	TokenManager.in_slime_quest = false
+#Makes the variable false and does not allow random entering

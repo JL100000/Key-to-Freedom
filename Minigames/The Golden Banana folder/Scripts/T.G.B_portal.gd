@@ -16,3 +16,4 @@ func _on_body_entered(body: Node2D) -> void:
 		TokenManager.the_golden_banana_won = true
 		if win_screen_2:
 			win_screen_2.show()
+			#Handles win and lose

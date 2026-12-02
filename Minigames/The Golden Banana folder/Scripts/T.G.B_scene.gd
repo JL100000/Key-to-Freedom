@@ -14,3 +14,4 @@ func _process(delta: float) -> void:
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://General/Scenes/arcade.tscn")
+	#Will take you back to the main menu if you click back

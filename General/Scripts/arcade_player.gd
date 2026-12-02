@@ -33,8 +33,10 @@ func _physics_process(delta: float) -> void:
 	if velocity.length() == 0:
 		animation.play("default")
 		footsteps.stop()
+		#When an x or y value is not being moved then the animation and sounds are defualt
 	else:
 		animation.play("move")
 		if not footsteps.playing:
 			footsteps.play()
+			#Otherwise the player is moving and the moving animation can play and if the footsteps were not playing they now play
 	

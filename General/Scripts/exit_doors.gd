@@ -20,6 +20,7 @@ func _process(delta: float) -> void:
 		animation_1.play("unlocked")
 		animation_2.play("unlocked")
 		TokenManager.unlocked_door = true
+#If the player is within the area, has the key and presses interact this makes the unlcokes door globabl variable true which allows the win screen to spawn in
 
 	if TokenManager.play_again == 1:
 		animation_1.play("unlocked")
@@ -36,7 +37,7 @@ func _on_body_entered(body: Node2D) -> void:
 		animation_1.play("interact")
 		animation_2.play("interact")
 		unlock_door = true
-		
+		#If you have the key then when you enter the area again you can still win.
 
 
 func _on_body_exited(body: Node2D) -> void:
@@ -45,3 +46,4 @@ func _on_body_exited(body: Node2D) -> void:
 	animation_1.play("locked")
 	animation_2.play("locked")
 	unlock_door = false
+#This just makes sure when you exit the body it is false so a bug that spawned the winscreen every where does not happen

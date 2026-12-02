@@ -24,7 +24,7 @@ func _ready() -> void:
 	randomize()
 	reset_round()
 	music.play()
-
+#spawns the ball in a random direction
 func _draw() -> void:
 	var line_start = Vector2(game_area_size.x/2.0, 0)
 	var line_end = Vector2(game_area_size.x/2.0, game_area_size.y)
@@ -55,6 +55,7 @@ func reset_game():
 	score = Vector2i.ZERO
 	hud.reset_score()
 	reset_round()
+	#Handles winning and loosing
 
 func reset_round():
 	var reset_pos = game_area_size / 2.0
@@ -63,7 +64,7 @@ func reset_round():
 	await start_delay.timeout
 	ball.active = true
 	simulate_ball_movement()
-
+#resets the ball in the middle for a short while after each round
 func _on_detector_ball_out(is_left):
 	if is_left:
 		score.y +=1 # right scored
@@ -82,7 +83,7 @@ func update_l2d(points):
 	for point in points:
 		var localized_point = l2d.to_local(point)
 		l2d.add_point(localized_point)
-
+#Keeps the point system updated
 func _on_ball_bounced():
 	simulate_ball_movement()
 
@@ -108,7 +109,7 @@ func simulate_ball_movement(seconds: float = 3.0):
 		if ball_pos.y <= top_limit || ball_pos.y >= bottom_limit:
 			move_dir_copy.y *= -1
 			points.append(ball_pos)
-
+#The code for the ball limits and ball spawning
 	points.append(ball_pos)
 	if paddle_one.is_ai:
 		paddle_one.ai_target_ypos = ball_pos.y

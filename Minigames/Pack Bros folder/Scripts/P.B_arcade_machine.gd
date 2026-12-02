@@ -12,7 +12,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if is_player_inside == true and Input.is_action_just_pressed("interact"):
 		get_tree().change_scene_to_file("res://Minigames/Pack Bros folder/Scenes/P.B_scene.tscn")
-
+#Takes you the PacBro game
 
 
 
@@ -29,7 +29,7 @@ func _on_body_entered(body: Node2D) -> void:
 		#animation.play("idle")
 		#label.visible = false
 		#label_2.visible = false
-
+#This code has no purpose and is jsut being kept nullified untill it is needed
 
 func _on_body_exited(body: Node2D) -> void:
 	is_player_inside = false
@@ -37,3 +37,4 @@ func _on_body_exited(body: Node2D) -> void:
 	label.visible = false
 	label_2.visible = false
 	TokenManager.in_packbro = false
+	#Just plays the idle animation and make the variable false when body has exited.

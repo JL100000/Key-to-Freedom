@@ -63,10 +63,10 @@ theme_override_font_sizes/font_size = 40
 text = "Aim of the game"
 
 [node name="Label4" type="Label" parent="." unique_id=808000348]
-offset_left = 492.0
-offset_top = 408.0
-offset_right = 660.0
-offset_bottom = 459.0
+offset_left = 489.0
+offset_top = 436.0
+offset_right = 657.0
+offset_bottom = 487.0
 theme_override_fonts/font = ExtResource("3_bduvi")
 theme_override_font_sizes/font_size = 40
 text = "Controls"
@@ -83,7 +83,9 @@ theme_override_font_sizes/font_size = 25
 text = "Now that you are out of the volcano, you need to reach the next portal by 
 crossing over a lava lake and escape through a series of passages.
  You can die from either hitting the spikes for falling into the lava. 
-If you can make it to the portal, you receive a token."
+If you can make it to the portal, you receive a token.
+You may not jump a height more than 2 blocks but can jump a great horizonatal
+distance when you apply velocity."
 vertical_alignment = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1150797169]
@@ -93,10 +95,10 @@ sprite_frames = SubResource("SpriteFrames_klult")
 autoplay = "default"
 
 [node name="Label5" type="Label" parent="." unique_id=724931441]
-offset_left = 152.0
-offset_top = 472.0
-offset_right = 1000.0
-offset_bottom = 574.0
+offset_left = 151.0
+offset_top = 496.0
+offset_right = 999.0
+offset_bottom = 598.0
 theme_override_fonts/font = ExtResource("3_bduvi")
 theme_override_font_sizes/font_size = 25
 text = "Space, the up arrow or W to jump

@@ -10,4 +10,4 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if TokenManager.tokens == 6 and TokenManager.have_key == true:
 		queue_free()
-		#works but too early
+		#When the token manager has 6 tokens  and you have bought the key the key dissapears to give the illusion you have bought it.

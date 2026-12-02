@@ -17,7 +17,7 @@ func _ready():
 	TokenManager.enemies_spawning = true
 	TokenManager.enemies_shooting = true
 	music.play()
-
+#Begines by starting spawning, playing soundtrack, and constantly updating the score.
 func _update_ui():
 	$game_ui/score_label.text = "Score: " + str(score)
 	if score == 2000:
@@ -38,12 +38,12 @@ func _update_ui():
 			explosion.position = enemy.position
 			get_parent().add_child(explosion)
 			enemy.queue_free()
-			
+			#Tjis large piece of code handles win, lose, scoring and a few enemy aspects.
 
 func _on_enemy_killed():
 	score += 50
 	_update_ui()
-
+#The enemy killed function gives you points while updating score
 
 func _on_pr_enemy_spawn_timeout() -> void:
 	if TokenManager.enemies_spawning == true:
@@ -53,7 +53,7 @@ func _on_pr_enemy_spawn_timeout() -> void:
 		enemy.enemy_killed.connect(_on_enemy_killed)
 		add_child(enemy)
 		enemy.add_to_group("enemies")
-		
+		#enemy spawning and positioning
 
 
 func _on_pr_player_player_killed() -> void:
@@ -62,7 +62,7 @@ func _on_pr_player_player_killed() -> void:
 	get_tree().call_group("missiles", "queue_free")
 	if death_screen:
 		death_screen.show()
-
+#Deletes enemies and shows the death screen when you die.
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://General/Scenes/arcade.tscn")

@@ -13,7 +13,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-
+#When it's body is entered the signal emits deleting the magma blockage.
 func _on_body_entered(body: Node2D) -> void:
 	animation.play("activated")
 	activated_sound.play()

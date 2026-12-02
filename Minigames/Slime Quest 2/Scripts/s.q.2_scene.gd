@@ -11,7 +11,7 @@ func _ready() -> void:
 	Gamedate.has_checkpoint = false
 	Gamedate.checkpoint = Vector2.ZERO
 	music.play()
-
+#resets checkpoint system
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

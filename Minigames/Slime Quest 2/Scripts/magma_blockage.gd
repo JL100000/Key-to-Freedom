@@ -10,7 +10,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-
+#For the different levers if they are activated this deletes itself.
 func _on_magma_lever_activated_1() -> void:
 	queue_free()
 

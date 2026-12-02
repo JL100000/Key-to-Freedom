@@ -14,7 +14,7 @@ const JUMP_VELOCITY = -400.0
 func _ready() -> void:
 	if Gamedate.has_checkpoint:
 		global_position = Gamedate.checkpoint
-
+#checks if you have a checkpoint and will teleport you to that position if you do
 
 
 func _physics_process(delta: float) -> void:
@@ -25,7 +25,7 @@ func _physics_process(delta: float) -> void:
 	#Handles respawn
 	if position.y > 500:
 		respawn()
-#Ensures the player cannot go below y value of 615 preventing infinite falls
+		#Ensures the player cannot go below y value of 615 preventing infinite falls
 	
 	# Handles jump.
 	if Input.is_action_just_pressed("jump") and is_on_floor():

@@ -7,7 +7,7 @@ extends Node2D
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://General/Scenes/main_menu.tscn")
-
+#Simply takes you back to the main menu on back button presson
 func _ready() -> void:
 	token_label.visible = true
 	key_label.visible = false
@@ -15,6 +15,7 @@ func _ready() -> void:
 	
 func update_token_display() -> void:
 	token_label.text = "Tokens: " + str(TokenManager.tokens)
+	#This just displays the score
 
 func _process(delta: float) -> void:
 	if TokenManager.four_tokens == true:
@@ -23,3 +24,4 @@ func _process(delta: float) -> void:
 	if TokenManager.unlocked_door == true:
 		if overall_win_screen:
 			overall_win_screen.show()
+#This code checks if we have enough tokens which is not four but six and if that is true then the win screen can show.

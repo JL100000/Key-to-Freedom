@@ -23,7 +23,7 @@ const JUMP_VELOCITY = -450.0
 func _ready() -> void:
 	if Gamedate.has_checkpoint:
 		global_position = Gamedate.checkpoint
-	
+	#Checks if you have a checkpoint and if you do will teleport you towardsd it
 
 
 func _physics_process(delta: float) -> void:

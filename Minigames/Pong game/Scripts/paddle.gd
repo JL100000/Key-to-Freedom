@@ -26,11 +26,11 @@ func _physics_process(delta: float) -> void:
 		velocity = move_toward(velocity, 0.0, 2.0)
 	global_position.y += velocity
 	global_position.y = clampf(global_position.y, 50, 598)
-
+#Just the controls for the paddles and how the glide with velocity
 func _on_body_entered(body: Node2D) -> void:
 	if body is Ball:
 		body.bounce_from_paddle(global_position.y, 100)
-
+#Makes the ball bounce
 func get_ai_movement_dir():
 	var dist_to_target = abs(ai_target_ypos - global_position.y)
 	var accuracy_dist = 25.0
@@ -41,3 +41,4 @@ func get_ai_movement_dir():
 			return -1
 	else:
 		return 0
+		#The accuarcy of the ai

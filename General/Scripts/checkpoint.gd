@@ -14,6 +14,6 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node2D) -> void:
 #Just checking any valid bodies to trigger it
 	if body.is_in_group("players"):
-		#It makes sure the next time you die you span at the globabl position of the checkpoint
+		#It makes sure the next time you die you spawn at the globabl position of the checkpoint
 		Gamedate.checkpoint = global_position
 		Gamedate.has_checkpoint = true
